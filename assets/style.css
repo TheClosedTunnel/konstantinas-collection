@@ -95,6 +95,7 @@ a.card:hover{transform:translateY(-3px);box-shadow:0 1px 0 var(--line),0 14px 30
 .item-sub{font-size:1.05rem;color:var(--muted);margin:0 0 .5em}
 .item-price{font-size:1.05rem;margin:0}
 .item-price strong{font-family:var(--serif);font-size:1.7rem}
+.price-note{display:inline-block;margin:.6em 0 0;background:#fbeee9;border:1px solid #e6b9a9;color:#6d2312;font-weight:600;font-size:.92rem;padding:.35em .8em;border-radius:6px}
 .item-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:40px;align-items:start}
 .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
 .g-item{margin:0}

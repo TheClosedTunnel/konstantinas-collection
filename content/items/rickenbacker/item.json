@@ -4,12 +4,62 @@
  "category": "guitars",
  "price": 2600,
  "status": "available",
- "page": false,
+ "page": true,
  "title": "2010 Rickenbacker 360/12",
  "subtitle": {
   "en": "USA-made 12-string semi-hollow electric · Metallic blue · Rickenbacker hard case",
   "el": "Δωδεκάχορδη ημιακουστική ηλεκτρική, κατασκευή ΗΠΑ · Μεταλλικό μπλε · Σκληρή θήκη Rickenbacker",
   "ru": "12-струнная полуакустическая электрогитара, США · Синий металлик · Жёсткий кейс Rickenbacker",
   "es": "Eléctrica semihueca de 12 cuerdas hecha en EE. UU. · Azul metalizado · Estuche rígido Rickenbacker"
- }
+ },
+ "captions": [
+  {
+   "en": "In its case",
+   "el": "Στη θήκη της",
+   "ru": "В кейсе",
+   "es": "En su estuche"
+  },
+  {
+   "en": "Five controls",
+   "el": "Πέντε χειριστήρια",
+   "ru": "Пять регуляторов",
+   "es": "Cinco controles"
+  },
+  {
+   "en": "Headstock from the front",
+   "el": "Η κεφαλή από μπροστά",
+   "ru": "Головка грифа спереди",
+   "es": "Clavijero de frente"
+  },
+  {
+   "en": "Twelve tuners",
+   "el": "Δώδεκα κλειδιά",
+   "ru": "Двенадцать колков",
+   "es": "Doce clavijas"
+  },
+  {
+   "en": "Standard and Rick-O-Sound outputs",
+   "el": "Έξοδοι Standard και Rick-O-Sound",
+   "ru": "Выходы Standard и Rick-O-Sound",
+   "es": "Salidas Standard y Rick-O-Sound"
+  },
+  {
+   "en": "Back of the body",
+   "el": "Πίσω πλευρά του σώματος",
+   "ru": "Задняя дека",
+   "es": "Trasera del cuerpo"
+  },
+  {
+   "en": "Care manual and polishing cloth",
+   "el": "Εγχειρίδιο φροντίδας και πανί γυαλίσματος",
+   "ru": "Буклет по уходу и салфетка",
+   "es": "Manual de cuidado y paño de pulir"
+  },
+  {
+   "en": "RIC badge on the case",
+   "el": "Σήμα RIC στη θήκη",
+   "ru": "Знак RIC на кейсе",
+   "es": "Insignia RIC en el estuche"
+  }
+ ]
 }

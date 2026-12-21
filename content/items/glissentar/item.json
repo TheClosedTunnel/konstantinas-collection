@@ -4,12 +4,62 @@
  "category": "guitars",
  "price": 1150,
  "status": "available",
- "page": false,
+ "page": true,
  "title": "Godin A11 Glissentar",
  "subtitle": {
   "en": "11-string fretless acoustic-electric · Natural finish · Godin gig bag",
   "el": "Ενδεκάχορδη άταστη ηλεκτροακουστική · Φυσικό φινίρισμα · Θήκη Godin",
   "ru": "11-струнная безладовая электроакустика · Натуральная отделка · Чехол Godin",
   "es": "Electroacústica sin trastes de 11 cuerdas · Acabado natural · Funda Godin"
- }
+ },
+ "captions": [
+  {
+   "en": "The whole instrument",
+   "el": "Ολόκληρο το όργανο",
+   "ru": "Инструмент целиком",
+   "es": "El instrumento completo"
+  },
+  {
+   "en": "Fretless fingerboard",
+   "el": "Άταστη ταστιέρα",
+   "ru": "Безладовый гриф",
+   "es": "Diapasón sin trastes"
+  },
+  {
+   "en": "Glissentar headstock",
+   "el": "Κεφαλή Glissentar",
+   "ru": "Головка Glissentar",
+   "es": "Clavijero Glissentar"
+  },
+  {
+   "en": "Tuners",
+   "el": "Κλειδιά",
+   "ru": "Колки",
+   "es": "Clavijas"
+  },
+  {
+   "en": "Back of the body",
+   "el": "Πίσω πλευρά του σώματος",
+   "ru": "Задняя дека",
+   "es": "Trasera del cuerpo"
+  },
+  {
+   "en": "Rear covers and signs of use",
+   "el": "Πίσω καπάκια και σημάδια χρήσης",
+   "ru": "Крышки и следы использования",
+   "es": "Tapas traseras y señales de uso"
+  },
+  {
+   "en": "Inspection card and booklet",
+   "el": "Κάρτα ελέγχου και φυλλάδιο",
+   "ru": "Карточка проверки и буклет",
+   "es": "Tarjeta de inspección y folleto"
+  },
+  {
+   "en": "Godin gig bag",
+   "el": "Θήκη Godin",
+   "ru": "Чехол Godin",
+   "es": "Funda Godin"
+  }
+ ]
 }

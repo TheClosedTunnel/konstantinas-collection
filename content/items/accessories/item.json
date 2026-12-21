@@ -4,7 +4,7 @@
  "category": "accessories",
  "price": null,
  "status": "available",
- "page": false,
+ "page": true,
  "title": {
   "en": "Strings, cables & studio accessories",
   "el": "Χορδές, καλώδια & αξεσουάρ στούντιο",
@@ -16,5 +16,43 @@
   "el": "Διαθέσιμα κατόπιν ερώτησης · Ρωτήστε για μεμονωμένα είδη",
   "ru": "По запросу · Спрашивайте об отдельных позициях",
   "es": "Disponibles bajo consulta · Pregunte por artículos concretos"
- }
+ },
+ "captions": [
+  {
+   "en": "Tuners and machine heads",
+   "el": "Κλειδιά και κουρδιστήρια",
+   "ru": "Колки и тюнеры",
+   "es": "Clavijas y afinadores"
+  },
+  {
+   "en": "Korg tuner and hardware",
+   "el": "Κουρδιστήρι Korg και εξαρτήματα",
+   "ru": "Тюнер Korg и фурнитура",
+   "es": "Afinador Korg y herrajes"
+  },
+  {
+   "en": "Straps",
+   "el": "Λουριά",
+   "ru": "Ремни",
+   "es": "Correas"
+  },
+  {
+   "en": "String packs",
+   "el": "Πακέτα χορδών",
+   "ru": "Упаковки струн",
+   "es": "Paquetes de cuerdas"
+  },
+  {
+   "en": "Studio cables",
+   "el": "Καλώδια στούντιο",
+   "ru": "Студийные кабели",
+   "es": "Cables de estudio"
+  },
+  {
+   "en": "Plugs and leads",
+   "el": "Βύσματα και καλώδια",
+   "ru": "Штекеры и провода",
+   "es": "Conectores y cables"
+  }
+ ]
 }

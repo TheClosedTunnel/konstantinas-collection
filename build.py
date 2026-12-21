@@ -358,6 +358,7 @@ def item_page(items, it, lang):
       <h1>{esc(title)}</h1>
       <p class="item-sub">{esc(tr(it["subtitle"], lang))}</p>
       <p class="item-price"><strong>{esc(pr)}</strong> · {esc(t["private_sale_line"])} {badge}</p>
+      {f'<p class="price-note">{esc(tr(it["price_note"], lang))}</p>' if it.get("price_note") else ""}
     </header>
     <div class="item-grid">
       <div class="gallery" data-total="{n}" data-label-of="{esc(t["photo_of"])}" data-label-close="{esc(t["close"])}" data-label-prev="{esc(t["prev"])}" data-label-next="{esc(t["next"])}">

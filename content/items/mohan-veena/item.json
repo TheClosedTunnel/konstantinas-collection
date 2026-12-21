@@ -4,12 +4,62 @@
  "category": "guitars",
  "price": 350,
  "status": "available",
- "page": false,
+ "page": true,
  "title": "Tronad Mohan Veena",
  "subtitle": {
   "en": "20-string Indian lap slide guitar · Guru Soundz London hard case",
   "el": "Ινδική κιθάρα slide 20 χορδών για παίξιμο στα γόνατα · Σκληρή θήκη Guru Soundz London",
   "ru": "20-струнная индийская слайд-гитара для игры на коленях · Жёсткий кейс Guru Soundz London",
   "es": "Guitarra slide india de regazo de 20 cuerdas · Estuche rígido Guru Soundz London"
- }
+ },
+ "captions": [
+  {
+   "en": "In its case",
+   "el": "Στη θήκη του",
+   "ru": "Инструмент в кейсе",
+   "es": "En su estuche"
+  },
+  {
+   "en": "Top and bridge",
+   "el": "Καπάκι και γέφυρα",
+   "ru": "Дека и подставка",
+   "es": "Tapa y puente"
+  },
+  {
+   "en": "Side tuners for the sympathetic strings",
+   "el": "Πλαϊνά κλειδιά για τις συμπαθητικές χορδές",
+   "ru": "Боковые колки резонансных струн",
+   "es": "Clavijas laterales de las cuerdas simpáticas"
+  },
+  {
+   "en": "Headstock",
+   "el": "Κεφαλή",
+   "ru": "Головка",
+   "es": "Clavijero"
+  },
+  {
+   "en": "Interior label",
+   "el": "Εσωτερική ετικέτα",
+   "ru": "Этикетка внутри",
+   "es": "Etiqueta interior"
+  },
+  {
+   "en": "Striped back",
+   "el": "Ριγέ πλάτη",
+   "ru": "Полосатая спинка",
+   "es": "Trasera veteada"
+  },
+  {
+   "en": "Rose Wood marking",
+   "el": "Ένδειξη Rose Wood",
+   "ru": "Надпись Rose Wood",
+   "es": "Marca Rose Wood"
+  },
+  {
+   "en": "Guru Soundz case",
+   "el": "Θήκη Guru Soundz",
+   "ru": "Кейс Guru Soundz",
+   "es": "Estuche Guru Soundz"
+  }
+ ]
 }

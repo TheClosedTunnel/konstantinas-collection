@@ -4,12 +4,38 @@
  "category": "amps",
  "price": 490,
  "status": "available",
- "page": false,
+ "page": true,
  "title": "Marshall JCM 2000 DSL401",
  "subtitle": {
   "en": "1999 · Made in England · 40-watt all-tube 1×12 combo",
   "el": "1999 · Κατασκευή Αγγλίας · Ολολαμπάτος combo 40 W, 1×12",
   "ru": "1999 · Сделано в Англии · Полностью ламповый комбо 40 Вт, 1×12",
   "es": "1999 · Hecho en Inglaterra · Combo 1×12 de 40 W totalmente a válvulas"
+ },
+ "captions": [
+  {
+   "en": "Front panel",
+   "el": "Μπροστινό πάνελ",
+   "ru": "Передняя панель",
+   "es": "Panel frontal"
+  },
+  {
+   "en": "Power and outputs",
+   "el": "Τροφοδοσία και έξοδοι",
+   "ru": "Питание и выходы",
+   "es": "Alimentación y salidas"
+  },
+  {
+   "en": "Current connection: lead in FX Send, speaker outputs empty",
+   "el": "Τρέχουσα σύνδεση: καλώδιο στο FX Send, κενές έξοδοι ηχείου",
+   "ru": "Текущее подключение: штекер в FX Send, выходы на динамик свободны",
+   "es": "Conexión actual: cable en FX Send, salidas de altavoz libres"
+  }
+ ],
+ "price_note": {
+  "en": "Not to be powered until checked by a technician",
+  "el": "Δεν ενεργοποιείται πριν ελεγχθεί από τεχνικό",
+  "ru": "Не включать до проверки техником",
+  "es": "No encender hasta la revisión de un técnico"
  }
 }

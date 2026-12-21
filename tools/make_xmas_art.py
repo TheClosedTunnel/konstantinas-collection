@@ -124,6 +124,6 @@ def tile(color, opacity, width):
             + "".join(parts) + "</g></svg>")
 
 
-(OUT / "watermark-light.svg").write_text(tile("#7a5f3a", 0.13, 1.3))
-(OUT / "watermark-dark.svg").write_text(tile("#e9d9b8", 0.07, 1.3))
+(OUT / "watermark-light.svg").write_text(tile("#7a5f3a", 0.21, 1.4))
+(OUT / "watermark-dark.svg").write_text(tile("#e9d9b8", 0.11, 1.4))
 print("ok")

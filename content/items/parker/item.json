@@ -4,12 +4,50 @@
  "category": "guitars",
  "price": 1250,
  "status": "available",
- "page": false,
+ "page": true,
  "title": "Parker NiteFly in Transparent Blue",
  "subtitle": {
   "en": "HSS pickups · Seymour Duncan bridge humbucker · Fishman piezo bridge",
   "el": "Μαγνήτες HSS · Humbucker γέφυρας Seymour Duncan · Πιεζοηλεκτρική γέφυρα Fishman",
   "ru": "Датчики HSS · Бриджевый хамбакер Seymour Duncan · Пьезобридж Fishman",
   "es": "Pastillas HSS · Humbucker Seymour Duncan en el puente · Puente piezoeléctrico Fishman"
- }
+ },
+ "captions": [
+  {
+   "en": "Full view, HSS pickups",
+   "el": "Ολόσωμη λήψη, μαγνήτες HSS",
+   "ru": "Общий вид, датчики HSS",
+   "es": "Vista completa, pastillas HSS"
+  },
+  {
+   "en": "Rear covers",
+   "el": "Πίσω καπάκια",
+   "ru": "Крышки на задней деке",
+   "es": "Tapas traseras"
+  },
+  {
+   "en": "Parker logo",
+   "el": "Λογότυπο Parker",
+   "ru": "Логотип Parker",
+   "es": "Logotipo Parker"
+  },
+  {
+   "en": "Sperzel locking tuners",
+   "el": "Κλειδιά κλειδώματος Sperzel",
+   "ru": "Колки с фиксацией Sperzel",
+   "es": "Clavijas de bloqueo Sperzel"
+  },
+  {
+   "en": "Parker literature",
+   "el": "Έντυπα Parker",
+   "ru": "Документация Parker",
+   "es": "Documentación Parker"
+  },
+  {
+   "en": "Parker gig bag",
+   "el": "Θήκη Parker",
+   "ru": "Чехол Parker",
+   "es": "Funda Parker"
+  }
+ ]
 }

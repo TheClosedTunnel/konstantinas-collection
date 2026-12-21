@@ -17,6 +17,16 @@ MAX = 1600
 
 def process(src: Path, spec: dict) -> Image.Image:
     im = ImageOps.exif_transpose(Image.open(src)).convert("RGB")
+    for box in spec.get("patch", []):
+        # cover a small object (e.g. an inventory slip) with the colour around it
+        x0, y0, x1, y1 = box
+        ring = [im.getpixel((x, y)) for x in range(x0 - 6, x1 + 6, 3) for y in (y0 - 6, y1 + 5)] + \
+               [im.getpixel((x, y)) for y in range(y0 - 6, y1 + 6, 3) for x in (x0 - 6, x1 + 5)]
+        ring.sort(key=sum)
+        c = ring[len(ring) // 2]
+        im.paste(Image.new("RGB", (x1 - x0, y1 - y0), c), (x0, y0))
+        region = im.crop((x0 - 10, y0 - 10, x1 + 10, y1 + 10)).filter(ImageFilter.GaussianBlur(5))
+        im.paste(region, (x0 - 10, y0 - 10))
     for box in spec.get("blur", []):
         region = im.crop(tuple(box))
         r = max(8, min(region.size) // 3)
