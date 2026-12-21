@@ -1,114 +1,129 @@
 #!/usr/bin/env python3
-"""Draw the seasonal SVG art (fir branches, string lights) into assets/xmas/.
-Deterministic (fixed random seed), so re-running gives the same files."""
-import math, random
+"""Draw the Christmas 'watermark paper' tiles into assets/season/.
+
+Line-art motifs (snowflakes, holly, fir sprigs, stars, baubles) scattered on a
+square tile that repeats behind the page text, like watermarked stationery.
+Two tiles: one for the light paper, one for the dark bands.
+"""
+import math
 from pathlib import Path
 
-OUT = Path(__file__).resolve().parent.parent / "assets/xmas"
-SRC = Path(__file__).resolve().parent / "xmas-src"  # big branch SVGs; rendered to .webp for the site
+OUT = Path(__file__).resolve().parent.parent / "assets/season"
 OUT.mkdir(parents=True, exist_ok=True)
-GREENS = ["#1d4a2f", "#245a37", "#2c6b40", "#1a3f29", "#33784a", "#3f8a55"]
+S = 460  # tile size
 
 
-def branch(rnd, x0, y0, angle, length, width, depth=0):
-    """Return list of SVG path strings for a fir branch with needles."""
-    out = []
-    a = math.radians(angle)
-    bend = rnd.uniform(-0.18, 0.18)
+def p(x, y):
+    return f"{x:.1f},{y:.1f}"
+
+
+def rot(x, y, a):
+    return x * math.cos(a) - y * math.sin(a), x * math.sin(a) + y * math.cos(a)
+
+
+def snowflake(r):
+    d = []
+    for k in range(6):
+        a = k * math.pi / 3
+        ex, ey = rot(0, -r, a)
+        d.append(f"M0,0 L{p(ex, ey)}")
+        for f, l in ((0.45, 0.28), (0.72, 0.2)):
+            bx, by = rot(0, -r * f, a)
+            for s in (-1, 1):
+                tx, ty = rot(s * r * l * 0.8, -r * f - r * l * 0.6, a)
+                d.append(f"M{p(bx, by)} L{p(tx, ty)}")
+    return f'<path d="{" ".join(d)}"/><circle r="{r * 0.12:.1f}"/>'
+
+
+def star(r, n=8):
     pts = []
-    steps = 40
-    for i in range(steps + 1):
-        t = i / steps
-        aa = a + bend * t
-        pts.append((x0 + math.cos(aa) * length * t, y0 + math.sin(aa) * length * t, aa, t))
-    d = "M" + " L".join(f"{x:.0f},{y:.0f}" for x, y, _, _ in pts)
-    out.append(f'<path d="{d}" stroke="#5a3b22" stroke-width="{max(1.2, width * 0.5):.0f}" fill="none" stroke-linecap="round"/>')
-    # needles
-    for x, y, aa, t in pts[1:]:
-        nl = width * 9.5 * (1 - 0.5 * t) * rnd.uniform(0.85, 1.15)
-        for side in (-1, 1):
-            for k in range(3):
-                na = aa + side * math.radians(rnd.uniform(38, 62)) + rnd.uniform(-0.05, 0.05)
-                ox, oy = x + rnd.uniform(-1.5, 1.5), y + rnd.uniform(-1.5, 1.5)
-                ex, ey = ox + math.cos(na) * nl, oy + math.sin(na) * nl
-                c = rnd.choice(GREENS)
-                out.append(f'<path d="M{ox:.0f},{oy:.0f} L{ex:.0f},{ey:.0f}" stroke="{c}" stroke-width="{rnd.uniform(1.8, 2.8):.0f}" stroke-linecap="round"/>')
-        # tip needles
-    tx, ty, ta, _ = pts[-1]
-    for k in range(5):
-        na = ta + rnd.uniform(-0.5, 0.5)
-        nl = width * 4
-        out.append(f'<path d="M{tx:.0f},{ty:.0f} L{tx + math.cos(na) * nl:.0f},{ty + math.sin(na) * nl:.0f}" stroke="{rnd.choice(GREENS)}" stroke-width="1.8" stroke-linecap="round"/>')
-    # side twigs
-    if depth < 1:
-        for t in (0.25, 0.45, 0.65):
-            x, y, aa, _ = pts[int(t * steps)]
-            for side in (-1, 1):
-                if rnd.random() < 0.8:
-                    out += branch(rnd, x, y, math.degrees(aa) + side * rnd.uniform(35, 50), length * (0.42 - t * 0.25), width * 0.8, depth + 1)
-    return out
+    for k in range(n * 2):
+        rr = r if k % 2 == 0 else r * 0.42
+        x, y = rot(0, -rr, k * math.pi / n)
+        pts.append(p(x, y))
+    return f'<path d="M{" L".join(pts)} Z"/>'
 
 
-def ornament(cx, cy, r, color, light):
-    gid = f"g{abs(hash((cx, cy, color))) % 10**6}"
-    return (f'<defs><radialGradient id="{gid}" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="{light}"/>'
-            f'<stop offset="1" stop-color="{color}"/></radialGradient></defs>'
-            f'<path d="M{cx},{cy - r - 14} L{cx},{cy - r}" stroke="#b8893f" stroke-width="1.2"/>'
-            f'<rect x="{cx - 4}" y="{cy - r - 5}" width="8" height="6" rx="1.5" fill="#c9a24e"/>'
-            f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="url(#{gid})"/>'
-            f'<ellipse cx="{cx - r * 0.35}" cy="{cy - r * 0.4}" rx="{r * 0.22}" ry="{r * 0.14}" fill="#fff" opacity=".55"/>')
+def holly_leaf(L):
+    # spiky leaf outline along +x
+    top, bot = [], []
+    n = 4
+    for i in range(n + 1):
+        t = i / n
+        x = t * L
+        w = math.sin(t * math.pi) * L * 0.22
+        spike = (L * 0.06) if 0 < i < n else 0
+        top.append(p(x, -w - spike))
+        if i < n:
+            xm = (i + 0.5) / n * L
+            wm = math.sin((i + 0.5) / n * math.pi) * L * 0.22
+            top.append(p(xm, -wm * 0.72))
+    for i in range(n, -1, -1):
+        t = i / n
+        x = t * L
+        w = math.sin(t * math.pi) * L * 0.22
+        spike = (L * 0.06) if 0 < i < n else 0
+        bot.append(p(x, w + spike))
+        if i > 0:
+            xm = (i - 0.5) / n * L
+            wm = math.sin((i - 0.5) / n * math.pi) * L * 0.22
+            bot.append(p(xm, wm * 0.72))
+    return f'<path d="M{" L".join(top + bot)} Z"/><path d="M0,0 L{p(L * 0.95, 0)}"/>'
 
 
-def corner(name, seed, ornaments):
-    rnd = random.Random(seed)
-    W, H = 520, 300
-    paths = []
-    paths += branch(rnd, -30, 30, 12, 430, 2.6)
-    paths += branch(rnd, -20, 110, -4, 300, 2.2)
-    paths += branch(rnd, 40, -20, 38, 260, 2.0)
-    orn = "".join(ornament(*o) for o in ornaments)
-    svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}">'
-           f'<g>{"".join(paths)}</g>{orn}</svg>')
-    SRC.mkdir(exist_ok=True)
-    (SRC / name).write_text(svg)
+def holly(L):
+    return (f'<g transform="rotate(-150)">{holly_leaf(L)}</g><g transform="rotate(-30)">{holly_leaf(L)}</g>'
+            f'<circle cx="-5" cy="6" r="{L * 0.11:.1f}"/><circle cx="6" cy="7" r="{L * 0.11:.1f}"/><circle cx="0" cy="-3" r="{L * 0.11:.1f}"/>')
 
 
-corner("branch-left.svg", 7, [(210, 92, 17, "#a3201b", "#ee6b5a"), (330, 70, 13, "#b8893f", "#f6d98d"), (120, 150, 12, "#1f5a8a", "#7fb6e0")])
-corner("branch-right.svg", 11, [(250, 85, 16, "#b8893f", "#f6d98d"), (150, 135, 13, "#a3201b", "#ee6b5a")])
-
-# String lights: one tile = 4 bulbs on a sagging wire; tile repeats horizontally.
-COLORS = [("#ff5a4e", "#ffb3a8"), ("#ffd166", "#fff1c2"), ("#5fd38d", "#c9f5d9"), ("#5aa9ff", "#c7e2ff")]
-TW, TH = 240, 44
-seg = TW / 4
-
-
-def wire_y(x):
-    # sag between hooks every `seg` px
-    t = (x % seg) / seg
-    return 6 + 10 * 4 * t * (1 - t)
+def fir(L):
+    d = [f"M0,0 Q{p(L * 0.5, -L * 0.06)} {p(L, 0)}"]
+    n = 14
+    for i in range(1, n):
+        t = i / n
+        x, y = t * L, -L * 0.06 * 4 * t * (1 - t) * 0.5
+        nl = L * 0.16 * (1 - 0.6 * t)
+        for s in (-1, 1):
+            a = math.radians(50) * s
+            d.append(f"M{p(x, y)} L{p(x + math.cos(a) * nl, y + math.sin(a) * nl)}")
+    return f'<path d="{" ".join(d)}"/>'
 
 
-def bulbs(which, glow):
-    s = []
-    for i, (c, cl) in enumerate(COLORS):
-        if which is not None and i % 2 != which:
-            continue
-        x = seg * i + seg / 2
-        y = wire_y(x) + 2
-        if glow:
-            s.append(f'<circle cx="{x}" cy="{y + 12}" r="13" fill="{c}" opacity=".45" filter="url(#b)"/>'
-                     f'<ellipse cx="{x}" cy="{y + 12}" rx="5.5" ry="8.5" fill="{cl}"/>')
-        else:
-            s.append(f'<rect x="{x - 3.5}" y="{y - 1}" width="7" height="6" rx="1.5" fill="#2b2622"/>'
-                     f'<ellipse cx="{x}" cy="{y + 12}" rx="5.5" ry="8.5" fill="{c}"/>'
-                     f'<ellipse cx="{x - 1.8}" cy="{y + 8.5}" rx="1.6" ry="3" fill="#fff" opacity=".6"/>')
-    return "".join(s)
+def bauble(r):
+    return (f'<circle cx="0" cy="0" r="{r}"/><rect x="{-r * 0.28:.1f}" y="{-r * 1.22:.1f}" width="{r * 0.56:.1f}" height="{r * 0.25:.1f}" rx="1"/>'
+            f'<path d="M0,{-r * 1.22:.1f} Q{r * 0.3:.1f},{-r * 1.7:.1f} 0,{-r * 1.9:.1f}"/>'
+            f'<path d="M{-r},0 Q0,{r * 0.35:.1f} {r},0 M{-r * 0.86:.1f},{-r * 0.5:.1f} Q0,{-r * 0.2:.1f} {r * 0.86:.1f},{-r * 0.5:.1f}"/>')
 
 
-wire = "M0,6 " + " ".join(f"Q{seg * i + seg / 2},{6 + 20} {seg * (i + 1)},6" for i in range(4))
-head = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {TW} {TH}" width="{TW}" height="{TH}">'
-blur = '<defs><filter id="b" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="4"/></filter></defs>'
-(OUT / "lights.svg").write_text(head + f'<path d="{wire}" stroke="#7a6a5a" stroke-width="1.6" fill="none"/>' + bulbs(None, False) + "</svg>")
-(OUT / "glow-a.svg").write_text(head + blur + bulbs(0, True) + "</svg>")
-(OUT / "glow-b.svg").write_text(head + blur + bulbs(1, True) + "</svg>")
-print("ok", [p.name for p in OUT.iterdir()])
+def sparkle(r):
+    return f'<path d="M0,{-r} Q0,0 {r},0 Q0,0 0,{r} Q0,0 {-r},0 Q0,0 0,{-r} Z"/>'
+
+
+# (motif, x, y, rotation, size) — placed so the tile repeats without seams
+LAYOUT = [
+    (snowflake, 70, 80, 10, 30), (holly, 300, 60, 15, 34), (fir, 170, 210, -25, 120),
+    (star, 400, 200, 0, 16), (bauble, 80, 330, -12, 20), (snowflake, 330, 350, 25, 22),
+    (sparkle, 230, 120, 0, 8), (sparkle, 420, 420, 0, 6), (sparkle, 30, 200, 0, 6),
+    (holly, 210, 410, -40, 26), (star, 160, 30, 0, 9), (snowflake, 440, 30, 0, 12),
+    (sparkle, 360, 260, 0, 5), (fir, 20, 440, -60, 70),
+]
+
+
+def tile(color, opacity, width):
+    parts = []
+    for fn, x, y, r, s in LAYOUT:
+        g = f'<g transform="translate({x},{y}) rotate({r})">{fn(s)}</g>'
+        parts.append(g)
+        # wrap copies so motifs crossing the edge continue on the other side
+        for dx in (-S, 0, S):
+            for dy in (-S, 0, S):
+                if (dx or dy) and (x + dx > -80 and x + dx < S + 80 and y + dy > -80 and y + dy < S + 80):
+                    parts.append(f'<g transform="translate({x + dx},{y + dy}) rotate({r})">{fn(s)}</g>')
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {S} {S}" width="{S}" height="{S}">'
+            f'<g fill="none" stroke="{color}" stroke-opacity="{opacity}" stroke-width="{width}" stroke-linecap="round" stroke-linejoin="round">'
+            + "".join(parts) + "</g></svg>")
+
+
+(OUT / "watermark-light.svg").write_text(tile("#7a5f3a", 0.13, 1.3))
+(OUT / "watermark-dark.svg").write_text(tile("#e9d9b8", 0.07, 1.3))
+print("ok")

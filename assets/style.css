@@ -150,37 +150,13 @@ body.lb-open{overflow:hidden}
   .card-price{font-size:1.1rem}
 }
 
-/* ---------- Season: Christmas (switch with "season" in content/config.json) ---------- */
-.season-christmas{--accent:#a3201b}
-.season-christmas .site-header{box-shadow:none}
-.xmas-lights{position:absolute;left:0;right:0;bottom:-30px;height:44px;pointer-events:none;
-  background:url(xmas/lights.svg) repeat-x 0 0/240px 44px}
-.xmas-lights i,.xmas-lights b{position:absolute;inset:0;background:url(xmas/glow-a.svg) repeat-x 0 0/240px 44px;animation:twinkle 2.6s ease-in-out infinite}
-.xmas-lights b{background-image:url(xmas/glow-b.svg);animation-delay:1.3s}
-@keyframes twinkle{0%,100%{opacity:1}50%{opacity:.25}}
-.season-christmas .hero{position:relative;padding-top:96px;overflow:hidden}
-.xmas-branch{position:absolute;top:-12px;width:min(440px,46vw);height:auto;pointer-events:none;z-index:2;filter:drop-shadow(0 6px 8px rgba(0,0,0,.18))}
-.xmas-branch-l{left:-34px}
-.xmas-branch-r{right:-34px;transform:scaleX(-1)}
-.xmas-greeting{position:relative;z-index:3;text-align:center;margin:-34px auto 18px;padding:0 22px;max-width:760px;
-  font-family:var(--serif);font-style:italic;font-size:clamp(1.05rem,2vw,1.35rem);color:var(--accent)}
+/* ---------- Season: Christmas (switch with "season" in content/config.json) ----------
+   Watermark paper: faint line-art motifs printed under the text. */
+.season-christmas{--accent:#a3201b;background:var(--paper) url(season/watermark-light.svg) repeat 0 0/460px 460px}
+.season-christmas .hero,.season-christmas .collection,.season-christmas .item{background:transparent}
+.season-christmas .viewing{background:rgba(232,222,206,.55)}
 .season-christmas .story,.season-christmas .site-footer{
-  background-color:var(--dark);
-  background-image:radial-gradient(2px 2px at 12% 22%,rgba(255,236,190,.55),transparent 60%),
-   radial-gradient(1px 1px at 28% 68%,rgba(255,236,190,.45),transparent 60%),
-   radial-gradient(2px 2px at 47% 35%,rgba(255,236,190,.4),transparent 60%),
-   radial-gradient(1px 1px at 63% 80%,rgba(255,236,190,.5),transparent 60%),
-   radial-gradient(2px 2px at 79% 18%,rgba(255,236,190,.45),transparent 60%),
-   radial-gradient(1px 1px at 91% 58%,rgba(255,236,190,.5),transparent 60%);
-  background-size:520px 320px}
-.season-christmas .card-cat{color:#1f5a3a}
-.season-christmas .btn-primary:hover{background:var(--accent);border-color:var(--accent)}
-.season-christmas .item{padding-top:44px}
-.season-christmas .collection{padding-top:44px}
-@media (max-width:860px){
-  .season-christmas .hero{padding-top:84px}
-  .xmas-branch{width:62vw;top:-6px}
-  .xmas-branch-l{left:-18vw}.xmas-branch-r{right:-18vw}
-  .xmas-greeting{margin-top:-30px;max-width:300px}
-}
-@media (prefers-reduced-motion:reduce){.xmas-lights i,.xmas-lights b{animation:none}}
+  background:var(--dark) url(season/watermark-dark.svg) repeat 0 0/460px 460px}
+.season-christmas .card{background:#fff}
+.season-christmas .note{background:rgba(255,255,255,.85)}
+.xmas-greeting{font-family:var(--serif);font-style:italic;font-size:1.05rem;color:var(--accent);margin:0 0 .5em}

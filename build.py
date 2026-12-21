@@ -147,7 +147,6 @@ def nav(lang, rel, path, cats_html):
     <nav class="langs" aria-label="Language">{switch}</nav>
   </div>
   <nav class="wrap cats" aria-label="Categories">{cats_html}</nav>
-  {'<div class="xmas-lights" aria-hidden="true"><i></i><b></b></div>' if SEASON == "christmas" else ""}
 </header>"""
 
 
@@ -264,14 +263,12 @@ def home(items, lang):
     music = CFG["music"]
     xmas_hero = ""
     if SEASON == "christmas":
-        xmas_hero = (f'<img class="xmas-branch xmas-branch-l" src="{{rel}}assets/xmas/branch-left.webp" alt="" aria-hidden="true">'
-                     f'<img class="xmas-branch xmas-branch-r" src="{{rel}}assets/xmas/branch-right.webp" alt="" aria-hidden="true">'
-                     f'<p class="xmas-greeting">{esc(t["season_greeting"])}</p>')
+        xmas_hero = f'<p class="xmas-greeting">{esc(t["season_greeting"])}</p>'
     body = f"""
 <section class="hero">
-  {xmas_hero}
   <div class="wrap hero-grid">
     <div class="hero-text">
+      {xmas_hero}
       <p class="kicker">{esc(t["hero_kicker"])}</p>
       <h1>{esc(t["hero_title"])}</h1>
       <p class="lede">{esc(t["hero_sub"])}</p>
