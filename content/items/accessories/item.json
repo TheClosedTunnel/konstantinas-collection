@@ -1,0 +1,20 @@
+{
+ "slug": "accessories",
+ "order": 13,
+ "category": "accessories",
+ "price": null,
+ "status": "available",
+ "page": false,
+ "title": {
+  "en": "Strings, cables & studio accessories",
+  "el": "Χορδές, καλώδια & αξεσουάρ στούντιο",
+  "ru": "Струны, кабели и студийные аксессуары",
+  "es": "Cuerdas, cables y accesorios de estudio"
+ },
+ "subtitle": {
+  "en": "Available by inquiry · Please ask about individual items",
+  "el": "Διαθέσιμα κατόπιν ερώτησης · Ρωτήστε για μεμονωμένα είδη",
+  "ru": "По запросу · Спрашивайте об отдельных позициях",
+  "es": "Disponibles bajo consulta · Pregunte por artículos concretos"
+ }
+}

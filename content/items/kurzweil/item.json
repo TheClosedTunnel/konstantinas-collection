@@ -1,0 +1,15 @@
+{
+ "slug": "kurzweil",
+ "order": 2,
+ "category": "keyboards",
+ "price": 950,
+ "status": "available",
+ "page": false,
+ "title": "Kurzweil PC3X",
+ "subtitle": {
+  "en": "88 weighted keys · Stage piano, synthesizer and production workstation",
+  "el": "88 βαρυκεντρισμένα πλήκτρα · Πιάνο σκηνής, συνθεσάιζερ και σταθμός παραγωγής",
+  "ru": "88 взвешенных клавиш · Сценическое пианино, синтезатор и рабочая станция",
+  "es": "88 teclas contrapesadas · Piano de escenario, sintetizador y workstation de producción"
+ }
+}

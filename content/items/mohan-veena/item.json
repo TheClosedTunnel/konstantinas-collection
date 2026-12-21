@@ -1,0 +1,15 @@
+{
+ "slug": "mohan-veena",
+ "order": 12,
+ "category": "guitars",
+ "price": 350,
+ "status": "available",
+ "page": false,
+ "title": "Tronad Mohan Veena",
+ "subtitle": {
+  "en": "20-string Indian lap slide guitar · Guru Soundz London hard case",
+  "el": "Ινδική κιθάρα slide 20 χορδών για παίξιμο στα γόνατα · Σκληρή θήκη Guru Soundz London",
+  "ru": "20-струнная индийская слайд-гитара для игры на коленях · Жёсткий кейс Guru Soundz London",
+  "es": "Guitarra slide india de regazo de 20 cuerdas · Estuche rígido Guru Soundz London"
+ }
+}

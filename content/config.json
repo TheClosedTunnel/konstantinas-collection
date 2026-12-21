@@ -1,0 +1,24 @@
+{
+  "_doc": "Site settings. site_url has no trailing slash. Change it when the custom domain is attached.",
+  "site_url": "https://theclosedtunnel.github.io/konstantinas-collection",
+  "site_name": "KonstantinAS Collection",
+  "languages": ["en", "el", "ru", "es"],
+  "default_language": "en",
+  "contact": {
+    "_doc": "Fill these in to switch the contact buttons on. whatsapp: digits only with country code, e.g. 35799123456. telegram: username without @.",
+    "whatsapp": "",
+    "telegram": ""
+  },
+  "music": {
+    "apple_embed": "https://embed.music.apple.com/us/album/plastecene-terrain-ep/527094628",
+    "apple_artist": "https://music.apple.com/us/artist/konstantinas/527094629"
+  },
+  "categories": [
+    {"id": "monitoring", "slug": "studio-monitoring"},
+    {"id": "keyboards", "slug": "keyboards"},
+    {"id": "amps", "slug": "guitar-amps"},
+    {"id": "guitars", "slug": "guitars"},
+    {"id": "accessories", "item": "accessories"}
+  ],
+  "hero_photos": ["les-paul-custom", "genelec", "rickenbacker"]
+}

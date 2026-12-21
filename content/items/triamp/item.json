@@ -1,0 +1,15 @@
+{
+ "slug": "triamp",
+ "order": 3,
+ "category": "amps",
+ "price": 1100,
+ "status": "available",
+ "page": false,
+ "title": "Hughes & Kettner TriAmp MK II",
+ "subtitle": {
+  "en": "German-built 100/50-watt tube head · Six channels · MIDI module",
+  "el": "Λαμπάτη κεφαλή 100/50 W γερμανικής κατασκευής · Έξι κανάλια · Μονάδα MIDI",
+  "ru": "Ламповый усилитель-голова 100/50 Вт, Германия · Шесть каналов · Модуль MIDI",
+  "es": "Cabezal a válvulas de 100/50 W fabricado en Alemania · Seis canales · Módulo MIDI"
+ }
+}

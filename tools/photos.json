@@ -1,0 +1,24 @@
+{
+  "_doc": "Public photo copies. 'src' is relative to the original 'Musical equipment' folder. Ops: crop [x0,y0,x1,y1], rotate (degrees, counter-clockwise), blur [[x0,y0,x1,y1], ...] (hides serials, labels). Coordinates are in original pixels, before rotation. Gallery order = list order; the first photo is the cover.",
+  "stratocaster": [
+    {"src": "Fender Stratocaster/photo_2026-12-04_15-09-57.jpg", "crop": [0, 262, 1280, 960]},
+    {"src": "Fender Stratocaster/photo_2026-12-15_19-09-10 (3).jpg"},
+    {"src": "Fender Stratocaster/photo_2026-12-15_19-09-10 (2).jpg", "blur": [[498, 688, 618, 750]]},
+    {"src": "Fender Stratocaster/photo_2026-12-15_19-09-11 (2).jpg", "crop": [0, 312, 1280, 960]},
+    {"src": "Fender Stratocaster/photo_2026-12-15_19-09-10 (4).jpg"},
+    {"src": "Fender Stratocaster/photo_2026-12-15_19-09-11 (3).jpg"},
+    {"src": "Fender Stratocaster/photo_2026-12-15_19-09-10.jpg"}
+  ],
+  "genelec": [{"src": "Speakers/set.jpg"}],
+  "kurzweil": [{"src": "Kurzweil PC3X 88-Key Weighted Production Station Keyboard/photo_2026-12-15_19-13-43 (2).jpg"}],
+  "triamp": [{"src": "Hughes & Kettner TriAmp MK II/photo_2026-12-15_19-15-35.jpg"}],
+  "marshall": [{"src": "Marshall JCM 2000 – DSL 401/photo_2026-12-15_18-42-50.jpg"}],
+  "les-paul-custom": [{"src": "Gibson Les Paul Custom/photo_2026-12-15_19-09-50 (3).jpg"}],
+  "rickenbacker": [{"src": "Rickenbacker 36012/photo_2026-12-04_15-09-57 (2).jpg"}],
+  "hd6x": [{"src": "Gibson Les Paul HD.6X-PRO Digital, Metallic Blue/photo_2026-12-14_14-30-06.jpg"}],
+  "hofner": [{"src": "Höfner Club Bass/photo_2026-12-04_15-09-57 (3).jpg"}],
+  "parker": [{"src": "Parker NiteFly/photo_2026-12-04_14-43-05.jpg"}],
+  "glissentar": [{"src": "Godin A11 Glissentar/photo_2026-12-15_19-07-08.jpg"}],
+  "mohan-veena": [{"src": "Tronad Mohan Veena/photo_2026-12-14_14-30-41.jpg"}],
+  "accessories": [{"src": "Wires, stringa and extras/photo_2026-12-15_19-17-12 (4).jpg"}]
+}

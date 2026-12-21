@@ -1,0 +1,15 @@
+{
+ "slug": "genelec",
+ "order": 1,
+ "category": "monitoring",
+ "price": 4950,
+ "status": "available",
+ "page": false,
+ "title": "Genelec 8240A × 5 + 7260A",
+ "subtitle": {
+  "en": "5.1 DSP monitoring system · GLM AutoCal kit · Stands, isolation platforms and bags",
+  "el": "Σύστημα παρακολούθησης 5.1 με DSP · Κιτ GLM AutoCal · Βάσεις, πλατφόρμες απομόνωσης και τσάντες",
+  "ru": "Система мониторинга 5.1 с DSP · Комплект GLM AutoCal · Стойки, платформы и сумки",
+  "es": "Sistema de monitorización 5.1 con DSP · Kit GLM AutoCal · Soportes, plataformas de aislamiento y bolsas"
+ }
+}

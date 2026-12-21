@@ -1,0 +1,15 @@
+{
+ "slug": "marshall",
+ "order": 4,
+ "category": "amps",
+ "price": 490,
+ "status": "available",
+ "page": false,
+ "title": "Marshall JCM 2000 DSL401",
+ "subtitle": {
+  "en": "1999 · Made in England · 40-watt all-tube 1×12 combo",
+  "el": "1999 · Κατασκευή Αγγλίας · Ολολαμπάτος combo 40 W, 1×12",
+  "ru": "1999 · Сделано в Англии · Полностью ламповый комбо 40 Вт, 1×12",
+  "es": "1999 · Hecho en Inglaterra · Combo 1×12 de 40 W totalmente a válvulas"
+ }
+}

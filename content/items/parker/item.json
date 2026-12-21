@@ -1,0 +1,15 @@
+{
+ "slug": "parker",
+ "order": 9,
+ "category": "guitars",
+ "price": 1250,
+ "status": "available",
+ "page": false,
+ "title": "Parker NiteFly in Transparent Blue",
+ "subtitle": {
+  "en": "HSS pickups · Seymour Duncan bridge humbucker · Fishman piezo bridge",
+  "el": "Μαγνήτες HSS · Humbucker γέφυρας Seymour Duncan · Πιεζοηλεκτρική γέφυρα Fishman",
+  "ru": "Датчики HSS · Бриджевый хамбакер Seymour Duncan · Пьезобридж Fishman",
+  "es": "Pastillas HSS · Humbucker Seymour Duncan en el puente · Puente piezoeléctrico Fishman"
+ }
+}

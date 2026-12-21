@@ -1,0 +1,15 @@
+{
+ "slug": "rickenbacker",
+ "order": 6,
+ "category": "guitars",
+ "price": 2600,
+ "status": "available",
+ "page": false,
+ "title": "2010 Rickenbacker 360/12",
+ "subtitle": {
+  "en": "USA-made 12-string semi-hollow electric · Metallic blue · Rickenbacker hard case",
+  "el": "Δωδεκάχορδη ημιακουστική ηλεκτρική, κατασκευή ΗΠΑ · Μεταλλικό μπλε · Σκληρή θήκη Rickenbacker",
+  "ru": "12-струнная полуакустическая электрогитара, США · Синий металлик · Жёсткий кейс Rickenbacker",
+  "es": "Eléctrica semihueca de 12 cuerdas hecha en EE. UU. · Azul metalizado · Estuche rígido Rickenbacker"
+ }
+}

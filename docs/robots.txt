@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://theclosedtunnel.github.io/konstantinas-collection/sitemap.xml

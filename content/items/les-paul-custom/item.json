@@ -1,0 +1,15 @@
+{
+ "slug": "les-paul-custom",
+ "order": 5,
+ "category": "guitars",
+ "price": 3200,
+ "status": "available",
+ "page": false,
+ "title": "Gibson Les Paul Custom in Ebony",
+ "subtitle": {
+  "en": "Twin humbuckers · Gold hardware · Brown Gibson USA hard case",
+  "el": "Δύο humbucker · Χρυσά εξαρτήματα · Καφέ σκληρή θήκη Gibson USA",
+  "ru": "Два хамбакера · Золотая фурнитура · Коричневый жёсткий кейс Gibson USA",
+  "es": "Dos humbuckers · Herrajes dorados · Estuche rígido marrón Gibson USA"
+ }
+}
