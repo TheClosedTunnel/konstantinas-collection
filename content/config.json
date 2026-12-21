@@ -4,6 +4,8 @@
   "site_name": "KonstantinAS Collection",
   "languages": ["en", "el", "ru", "es"],
   "default_language": "en",
+  "season": "christmas",
+  "_season_doc": "Seasonal decoration: \"christmas\" (lights, fir branches, greeting) or \"\" for none. Switch off after the holidays and rebuild.",
   "contact": {
     "_doc": "Fill these in to switch the contact buttons on. whatsapp: digits only with country code, e.g. 35799123456. telegram: username without @.",
     "whatsapp": "",

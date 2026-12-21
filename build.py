@@ -16,6 +16,8 @@ LANGS = CFG["languages"]
 DEFAULT = CFG["default_language"]
 T = {l: json.loads((ROOT / f"content/i18n/{l}.json").read_text()) for l in LANGS}
 SITE = CFG["site_url"].rstrip("/")
+SEASON = CFG.get("season", "")
+SEASON_CLASS = f"season-{SEASON}" if SEASON else ""
 LANG_SHORT = {"en": "EN", "el": "ΕΛ", "ru": "RU", "es": "ES"}
 OG_LOCALE = {"en": "en_GB", "el": "el_GR", "ru": "ru_RU", "es": "es_ES"}
 
@@ -145,6 +147,7 @@ def nav(lang, rel, path, cats_html):
     <nav class="langs" aria-label="Language">{switch}</nav>
   </div>
   <nav class="wrap cats" aria-label="Categories">{cats_html}</nav>
+  {'<div class="xmas-lights" aria-hidden="true"><i></i><b></b></div>' if SEASON == "christmas" else ""}
 </header>"""
 
 
@@ -192,7 +195,7 @@ def page(lang, path, title, desc, body, items, og_image=None, current_cat=None, 
 <link rel="icon" href="{rel}assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="{rel}assets/style.css">
 </head>
-<body>
+<body class="{SEASON_CLASS}">
 {nav(lang, rel, path, cats_nav(lang, rel, items, current_cat))}
 <main>
 {body.replace("{rel}", rel)}
@@ -259,8 +262,14 @@ def home(items, lang):
         f'<img src="{{rel}}img/{s}/01-s.jpg" alt="" class="hero-img hero-img-{n}">'
         for n, s in enumerate(CFG["hero_photos"]))
     music = CFG["music"]
+    xmas_hero = ""
+    if SEASON == "christmas":
+        xmas_hero = (f'<img class="xmas-branch xmas-branch-l" src="{{rel}}assets/xmas/branch-left.webp" alt="" aria-hidden="true">'
+                     f'<img class="xmas-branch xmas-branch-r" src="{{rel}}assets/xmas/branch-right.webp" alt="" aria-hidden="true">'
+                     f'<p class="xmas-greeting">{esc(t["season_greeting"])}</p>')
     body = f"""
 <section class="hero">
+  {xmas_hero}
   <div class="wrap hero-grid">
     <div class="hero-text">
       <p class="kicker">{esc(t["hero_kicker"])}</p>
