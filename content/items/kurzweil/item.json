@@ -1,0 +1,53 @@
+{
+ "slug": "kurzweil",
+ "order": 2,
+ "category": "keyboards",
+ "price": 950,
+ "status": "available",
+ "page": true,
+ "title": "Kurzweil PC3X",
+ "subtitle": {
+  "en": "88 weighted keys · Stage piano, synthesizer and production workstation",
+  "el": "88 βαρυκεντρισμένα πλήκτρα · Πιάνο σκηνής, συνθεσάιζερ και σταθμός παραγωγής",
+  "ru": "88 взвешенных клавиш · Сценическое пианино, синтезатор и рабочая станция",
+  "es": "88 teclas contrapesadas · Piano de escenario, sintetizador y workstation de producción"
+ },
+ "captions": [
+  {
+   "en": "The keyboard in its box",
+   "el": "Το πληκτρολόγιο στη συσκευασία του",
+   "ru": "Клавиатура в коробке",
+   "es": "El teclado en su caja"
+  },
+  {
+   "en": "Keys and packaging",
+   "el": "Πλήκτρα και συσκευασία",
+   "ru": "Клавиши и упаковка",
+   "es": "Teclas y embalaje"
+  },
+  {
+   "en": "Rear connections",
+   "el": "Συνδέσεις στο πίσω μέρος",
+   "ru": "Разъёмы на задней панели",
+   "es": "Conexiones traseras"
+  },
+  {
+   "en": "Panel under protective film",
+   "el": "Πάνελ με προστατευτική μεμβράνη",
+   "ru": "Панель под защитной плёнкой",
+   "es": "Panel bajo película protectora"
+  },
+  {
+   "en": "Original Kurzweil carton",
+   "el": "Αυθεντικό κουτί Kurzweil",
+   "ru": "Заводская коробка Kurzweil",
+   "es": "Caja original Kurzweil"
+  },
+  {
+   "en": "Model and voltage on the box",
+   "el": "Μοντέλο και τάση στο κουτί",
+   "ru": "Модель и напряжение на коробке",
+   "es": "Modelo y tensión en la caja"
+  }
+ ]
+}

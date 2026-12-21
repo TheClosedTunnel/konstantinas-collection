@@ -1,0 +1,59 @@
+{
+ "slug": "les-paul-custom",
+ "order": 5,
+ "category": "guitars",
+ "price": 3200,
+ "status": "available",
+ "page": true,
+ "title": "Gibson Les Paul Custom in Ebony",
+ "subtitle": {
+  "en": "Twin humbuckers · Gold hardware · Brown Gibson USA hard case",
+  "el": "Δύο humbucker · Χρυσά εξαρτήματα · Καφέ σκληρή θήκη Gibson USA",
+  "ru": "Два хамбакера · Золотая фурнитура · Коричневый жёсткий кейс Gibson USA",
+  "es": "Dos humbuckers · Herrajes dorados · Estuche rígido marrón Gibson USA"
+ },
+ "captions": [
+  {
+   "en": "Full view",
+   "el": "Ολόσωμη λήψη",
+   "ru": "В полный рост",
+   "es": "Vista completa"
+  },
+  {
+   "en": "Body and binding",
+   "el": "Σώμα και μπορντούρα",
+   "ru": "Корпус и окантовка",
+   "es": "Cuerpo y ribete"
+  },
+  {
+   "en": "Headstock inlay",
+   "el": "Ένθετο κεφαλής",
+   "ru": "Инкрустация головки грифа",
+   "es": "Incrustación del clavijero"
+  },
+  {
+   "en": "Grover tuners",
+   "el": "Κλειδιά Grover",
+   "ru": "Колки Grover",
+   "es": "Clavijas Grover"
+  },
+  {
+   "en": "Neck heel and back",
+   "el": "Πτέρνα μπράτσου και πλάτη",
+   "ru": "Пятка грифа и задняя дека",
+   "es": "Talón del mástil y trasera"
+  },
+  {
+   "en": "In the open case",
+   "el": "Στην ανοιχτή θήκη",
+   "ru": "В открытом кейсе",
+   "es": "En el estuche abierto"
+  },
+  {
+   "en": "Gibson USA case",
+   "el": "Θήκη Gibson USA",
+   "ru": "Кейс Gibson USA",
+   "es": "Estuche Gibson USA"
+  }
+ ]
+}

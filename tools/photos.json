@@ -1,0 +1,482 @@
+{
+ "_doc": "Public photo copies. 'src' is relative to the original 'Musical equipment' folder. Ops: patch [[x0,y0,x1,y1]] (cover with surrounding colour), crop [x0,y0,x1,y1], rotate (degrees, counter-clockwise), blur [[x0,y0,x1,y1], ...] (hides serials, labels). Coordinates are in original pixels, before rotation. Gallery order = list order; the first photo is the cover.",
+ "stratocaster": [
+  {
+   "src": "Fender Stratocaster/photo_2026-12-04_15-09-57.jpg",
+   "crop": [
+    0,
+    262,
+    1280,
+    960
+   ]
+  },
+  {
+   "src": "Fender Stratocaster/photo_2026-12-15_19-09-10 (3).jpg"
+  },
+  {
+   "src": "Fender Stratocaster/photo_2026-12-15_19-09-10 (2).jpg",
+   "blur": [
+    [
+     498,
+     688,
+     618,
+     750
+    ]
+   ]
+  },
+  {
+   "src": "Fender Stratocaster/photo_2026-12-15_19-09-11 (2).jpg",
+   "crop": [
+    0,
+    312,
+    1280,
+    960
+   ]
+  },
+  {
+   "src": "Fender Stratocaster/photo_2026-12-15_19-09-10 (4).jpg"
+  },
+  {
+   "src": "Fender Stratocaster/photo_2026-12-15_19-09-11 (3).jpg"
+  },
+  {
+   "src": "Fender Stratocaster/photo_2026-12-15_19-09-10.jpg"
+  }
+ ],
+ "genelec": [
+  {
+   "src": "Speakers/set.jpg"
+  },
+  {
+   "src": "Speakers/speacer_front_view.jpg"
+  },
+  {
+   "src": "Speakers/group_photo.jpg",
+   "blur": [
+    [
+     130,
+     400,
+     245,
+     445
+    ],
+    [
+     505,
+     408,
+     622,
+     452
+    ],
+    [
+     888,
+     413,
+     1002,
+     458
+    ],
+    [
+     438,
+     730,
+     485,
+     890
+    ],
+    [
+     1092,
+     750,
+     1140,
+     900
+    ]
+   ]
+  },
+  {
+   "src": "Speakers/speacer_back_side.jpg",
+   "blur": [
+    [
+     85,
+     870,
+     500,
+     945
+    ]
+   ]
+  },
+  {
+   "src": "Speakers/soundwoofer_front.jpg"
+  },
+  {
+   "src": "Speakers/soundwoofer_bac.jpg",
+   "blur": [
+    [
+     545,
+     580,
+     860,
+     700
+    ]
+   ]
+  },
+  {
+   "src": "Speakers/GLM.jpg"
+  },
+  {
+   "src": "Speakers/stand_ 5) items.jpg"
+  },
+  {
+   "src": "Speakers/photo_2026-12-20_15-25-16.jpg"
+  },
+  {
+   "src": "Speakers/photo_2026-12-20_15-29-17.jpg"
+  },
+  {
+   "src": "Speakers/speaker_wires.jpg"
+  },
+  {
+   "src": "Speakers/speaker_wires1.jpg"
+  }
+ ],
+ "kurzweil": [
+  {
+   "src": "Kurzweil PC3X 88-Key Weighted Production Station Keyboard/photo_2026-12-15_19-13-43 (2).jpg"
+  },
+  {
+   "src": "Kurzweil PC3X 88-Key Weighted Production Station Keyboard/photo_2026-12-15_19-13-43.jpg"
+  },
+  {
+   "src": "Kurzweil PC3X 88-Key Weighted Production Station Keyboard/photo_2026-12-15_19-13-43 (4).jpg"
+  },
+  {
+   "src": "Kurzweil PC3X 88-Key Weighted Production Station Keyboard/photo_2026-12-15_19-13-43 (5).jpg"
+  },
+  {
+   "src": "Kurzweil PC3X 88-Key Weighted Production Station Keyboard/photo_2026-12-15_19-13-43 (7).jpg"
+  },
+  {
+   "src": "Kurzweil PC3X 88-Key Weighted Production Station Keyboard/photo_2026-12-15_19-13-43 (8).jpg",
+   "blur": [
+    [
+     170,
+     400,
+     730,
+     665
+    ]
+   ]
+  }
+ ],
+ "triamp": [
+  {
+   "src": "Hughes & Kettner TriAmp MK II/photo_2026-12-15_19-15-35.jpg"
+  },
+  {
+   "src": "Hughes & Kettner TriAmp MK II/photo_2026-12-15_19-15-35 (3).jpg",
+   "blur": [
+    [
+     900,
+     460,
+     1080,
+     545
+    ]
+   ]
+  },
+  {
+   "src": "Hughes & Kettner TriAmp MK II/photo_2026-12-15_19-15-35 (4).jpg"
+  },
+  {
+   "src": "Hughes & Kettner TriAmp MK II/photo_2026-12-15_19-15-35 (2).jpg",
+   "blur": [
+    [
+     230,
+     780,
+     440,
+     1150
+    ]
+   ],
+   "rotate": 90
+  }
+ ],
+ "marshall": [
+  {
+   "src": "Marshall JCM 2000 – DSL 401/photo_2026-12-15_18-42-50.jpg"
+  },
+  {
+   "src": "Marshall JCM 2000 – DSL 401/photo_2026-12-15_18-42-50 (2).jpg"
+  },
+  {
+   "src": "Marshall JCM 2000 – DSL 401/photo_2026-12-15_18-42-50 (3).jpg",
+   "blur": [
+    [
+     980,
+     280,
+     1170,
+     360
+    ]
+   ]
+  }
+ ],
+ "les-paul-custom": [
+  {
+   "src": "Gibson Les Paul Custom/photo_2026-12-15_19-09-50 (3).jpg"
+  },
+  {
+   "src": "Gibson Les Paul Custom/photo_2026-12-15_19-09-50 (2).jpg"
+  },
+  {
+   "src": "Gibson Les Paul Custom/photo_2026-12-14_14-31-12.jpg"
+  },
+  {
+   "src": "Gibson Les Paul Custom/photo_2026-12-15_19-09-50 (7).jpg"
+  },
+  {
+   "src": "Gibson Les Paul Custom/photo_2026-12-15_19-09-50 (8).jpg"
+  },
+  {
+   "src": "Gibson Les Paul Custom/photo_2026-12-14_14-31-04.jpg"
+  },
+  {
+   "src": "Gibson Les Paul Custom/photo_2026-12-15_19-09-50.jpg"
+  }
+ ],
+ "rickenbacker": [
+  {
+   "src": "Rickenbacker 36012/photo_2026-12-04_15-09-57 (2).jpg",
+   "patch": [
+    [
+     160,
+     220,
+     252,
+     312
+    ]
+   ]
+  },
+  {
+   "src": "Rickenbacker 36012/photo_2026-12-15_19-12-26.jpg"
+  },
+  {
+   "src": "Rickenbacker 36012/photo_2026-12-15_19-12-26 (2).jpg",
+   "rotate": 180
+  },
+  {
+   "src": "Rickenbacker 36012/photo_2026-12-15_19-12-26 (3).jpg"
+  },
+  {
+   "src": "Rickenbacker 36012/photo_2026-12-15_19-12-26 (7).jpg",
+   "blur": [
+    [
+     255,
+     700,
+     540,
+     790
+    ]
+   ]
+  },
+  {
+   "src": "Rickenbacker 36012/photo_2026-12-15_19-12-26 (4).jpg"
+  },
+  {
+   "src": "Rickenbacker 36012/photo_2026-12-15_19-12-26 (5).jpg"
+  },
+  {
+   "src": "Rickenbacker 36012/photo_2026-12-15_19-12-27.jpg"
+  }
+ ],
+ "hd6x": [
+  {
+   "src": "Gibson Les Paul HD.6X-PRO Digital, Metallic Blue/photo_2026-12-14_14-30-06.jpg"
+  },
+  {
+   "src": "Gibson Les Paul HD.6X-PRO Digital, Metallic Blue/photo_2026-12-15_19-10-32 (3).jpg"
+  },
+  {
+   "src": "Gibson Les Paul HD.6X-PRO Digital, Metallic Blue/photo_2026-12-15_19-10-32 (4).jpg"
+  },
+  {
+   "src": "Gibson Les Paul HD.6X-PRO Digital, Metallic Blue/photo_2026-12-15_19-10-33 (2).jpg"
+  },
+  {
+   "src": "Gibson Les Paul HD.6X-PRO Digital, Metallic Blue/photo_2026-12-15_19-10-32 (5).jpg"
+  },
+  {
+   "src": "Gibson Les Paul HD.6X-PRO Digital, Metallic Blue/photo_2026-12-15_19-10-32 (6).jpg",
+   "blur": [
+    [
+     195,
+     135,
+     710,
+     240
+    ]
+   ]
+  },
+  {
+   "src": "Gibson Les Paul HD.6X-PRO Digital, Metallic Blue/photo_2026-12-15_19-10-32 (8).jpg",
+   "blur": [
+    [
+     940,
+     800,
+     1255,
+     870
+    ],
+    [
+     910,
+     385,
+     1195,
+     435
+    ]
+   ]
+  },
+  {
+   "src": "Gibson Les Paul HD.6X-PRO Digital, Metallic Blue/photo_2026-12-14_14-29-50.jpg"
+  }
+ ],
+ "hofner": [
+  {
+   "src": "Höfner Club Bass/photo_2026-12-04_15-09-57 (3).jpg"
+  },
+  {
+   "src": "Höfner Club Bass/photo_2026-12-15_19-11-42 (4).jpg"
+  },
+  {
+   "src": "Höfner Club Bass/photo_2026-12-15_19-11-43.jpg",
+   "blur": [
+    [
+     195,
+     700,
+     325,
+     815
+    ]
+   ]
+  },
+  {
+   "src": "Höfner Club Bass/photo_2026-12-15_19-11-43 (3).jpg",
+   "blur": [
+    [
+     650,
+     1045,
+     845,
+     1225
+    ]
+   ]
+  },
+  {
+   "src": "Höfner Club Bass/photo_2026-12-15_19-11-42 (3).jpg"
+  },
+  {
+   "src": "Höfner Club Bass/photo_2026-12-15_19-11-42 (2).jpg",
+   "blur": [
+    [
+     180,
+     740,
+     370,
+     815
+    ]
+   ]
+  },
+  {
+   "src": "Höfner Club Bass/photo_2026-12-15_19-11-43 (2).jpg"
+  },
+  {
+   "src": "Höfner Club Bass/photo_2026-12-15_19-11-42.jpg"
+  }
+ ],
+ "parker": [
+  {
+   "src": "Parker NiteFly/photo_2026-12-04_14-43-05.jpg",
+   "patch": [
+    [
+     146,
+     497,
+     220,
+     571
+    ]
+   ]
+  },
+  {
+   "src": "Parker NiteFly/photo_2026-12-20_17-27-17.jpg"
+  },
+  {
+   "src": "Parker NiteFly/photo_2026-12-04_14-43-34.jpg"
+  },
+  {
+   "src": "Parker NiteFly/photo_2026-12-20_17-27-22.jpg"
+  },
+  {
+   "src": "Parker NiteFly/photo_2026-12-04_14-43-38.jpg"
+  },
+  {
+   "src": "Parker NiteFly/photo_2026-12-20_17-26-55.jpg"
+  }
+ ],
+ "glissentar": [
+  {
+   "src": "Godin A11 Glissentar/photo_2026-12-15_19-07-08.jpg"
+  },
+  {
+   "src": "Godin A11 Glissentar/photo_2026-12-04_14-39-11.jpg"
+  },
+  {
+   "src": "Godin A11 Glissentar/photo_2026-12-04_14-39-14.jpg"
+  },
+  {
+   "src": "Godin A11 Glissentar/photo_2026-12-15_19-07-08 (2).jpg"
+  },
+  {
+   "src": "Godin A11 Glissentar/photo_2026-12-15_19-07-08 (3).jpg"
+  },
+  {
+   "src": "Godin A11 Glissentar/photo_2026-12-15_19-07-08 (4).jpg"
+  },
+  {
+   "src": "Godin A11 Glissentar/photo_2026-12-04_14-38-47.jpg",
+   "blur": [
+    [
+     575,
+     365,
+     755,
+     740
+    ]
+   ]
+  },
+  {
+   "src": "Godin A11 Glissentar/photo_2026-12-04_14-39-06.jpg"
+  }
+ ],
+ "mohan-veena": [
+  {
+   "src": "Tronad Mohan Veena/photo_2026-12-14_14-30-41.jpg"
+  },
+  {
+   "src": "Tronad Mohan Veena/photo_2026-12-15_19-07-58.jpg"
+  },
+  {
+   "src": "Tronad Mohan Veena/photo_2026-12-15_19-07-58 (2).jpg"
+  },
+  {
+   "src": "Tronad Mohan Veena/photo_2026-12-14_14-30-49.jpg"
+  },
+  {
+   "src": "Tronad Mohan Veena/photo_2026-12-15_19-07-57 (2).jpg"
+  },
+  {
+   "src": "Tronad Mohan Veena/photo_2026-12-15_19-07-58 (4).jpg"
+  },
+  {
+   "src": "Tronad Mohan Veena/photo_2026-12-15_19-07-57 (3).jpg"
+  },
+  {
+   "src": "Tronad Mohan Veena/photo_2026-12-14_14-30-29.jpg"
+  }
+ ],
+ "accessories": [
+  {
+   "src": "Wires, stringa and extras/photo_2026-12-15_19-17-12 (4).jpg"
+  },
+  {
+   "src": "Wires, stringa and extras/photo_2026-12-15_19-17-12 (6).jpg"
+  },
+  {
+   "src": "Wires, stringa and extras/photo_2026-12-15_19-17-12.jpg"
+  },
+  {
+   "src": "Wires, stringa and extras/photo_2026-12-15_19-17-12 (2).jpg"
+  },
+  {
+   "src": "Wires, stringa and extras/photo_2026-12-15_19-16-31 (5).jpg"
+  },
+  {
+   "src": "Wires, stringa and extras/photo_2026-12-15_19-16-31 (4).jpg"
+  }
+ ]
+}

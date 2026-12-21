@@ -1,0 +1,65 @@
+{
+ "slug": "hofner",
+ "order": 8,
+ "category": "guitars",
+ "price": 1650,
+ "status": "available",
+ "page": true,
+ "title": "2002 Höfner 500/2 Club Bass",
+ "subtitle": {
+  "en": "Made in Germany · Sunburst · Höfner certificate, hard case and strap",
+  "el": "Κατασκευή Γερμανίας · Sunburst · Πιστοποιητικό Höfner, σκληρή θήκη και λουρί",
+  "ru": "Сделано в Германии · Sunburst · Сертификат Höfner, жёсткий кейс и ремень",
+  "es": "Hecho en Alemania · Sunburst · Certificado Höfner, estuche rígido y correa"
+ },
+ "captions": [
+  {
+   "en": "Full view in the case",
+   "el": "Ολόσωμη λήψη στη θήκη",
+   "ru": "Общий вид в кейсе",
+   "es": "Vista completa en el estuche"
+  },
+  {
+   "en": "Corrosion on the pickup covers",
+   "el": "Οξείδωση στα καπάκια των μαγνητών",
+   "ru": "Коррозия на крышках датчиков",
+   "es": "Corrosión en las tapas de las pastillas"
+  },
+  {
+   "en": "Body and controls",
+   "el": "Σώμα και χειριστήρια",
+   "ru": "Корпус и управление",
+   "es": "Cuerpo y controles"
+  },
+  {
+   "en": "Figured back",
+   "el": "Πλάτη με νερά",
+   "ru": "Рисунок задней деки",
+   "es": "Trasera flameada"
+  },
+  {
+   "en": "Made in Germany headstock",
+   "el": "Κεφαλή Made in Germany",
+   "ru": "Головка Made in Germany",
+   "es": "Clavijero Made in Germany"
+  },
+  {
+   "en": "Höfner tag",
+   "el": "Ετικέτα Höfner",
+   "ru": "Бирка Höfner",
+   "es": "Etiqueta Höfner"
+  },
+  {
+   "en": "Strap and fittings",
+   "el": "Λουρί και εξαρτήματα",
+   "ru": "Ремень и фурнитура",
+   "es": "Correa y accesorios"
+  },
+  {
+   "en": "Hard case",
+   "el": "Σκληρή θήκη",
+   "ru": "Жёсткий кейс",
+   "es": "Estuche rígido"
+  }
+ ]
+}

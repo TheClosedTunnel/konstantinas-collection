@@ -1,0 +1,41 @@
+{
+ "slug": "triamp",
+ "order": 3,
+ "category": "amps",
+ "price": 1100,
+ "status": "available",
+ "page": true,
+ "title": "Hughes & Kettner TriAmp MK II",
+ "subtitle": {
+  "en": "German-built 100/50-watt tube head · Six channels · MIDI module",
+  "el": "Λαμπάτη κεφαλή 100/50 W γερμανικής κατασκευής · Έξι κανάλια · Μονάδα MIDI",
+  "ru": "Ламповый усилитель-голова 100/50 Вт, Германия · Шесть каналов · Модуль MIDI",
+  "es": "Cabezal a válvulas de 100/50 W fabricado en Alemania · Seis canales · Módulo MIDI"
+ },
+ "captions": [
+  {
+   "en": "Head only. The Jenkins cabinet is not included",
+   "el": "Μόνο η κεφαλή. Η καμπίνα Jenkins δεν περιλαμβάνεται",
+   "ru": "Только голова. Кабинет Jenkins в комплект не входит",
+   "es": "Solo el cabezal. La pantalla Jenkins no está incluida"
+  },
+  {
+   "en": "MIDI module and Red Box",
+   "el": "Μονάδα MIDI και Red Box",
+   "ru": "Модуль MIDI и Red Box",
+   "es": "Módulo MIDI y Red Box"
+  },
+  {
+   "en": "Effects loop and power switch",
+   "el": "Βρόχος εφέ και διακόπτης ισχύος",
+   "ru": "Петля эффектов и переключатель мощности",
+   "es": "Bucle de efectos y selector de potencia"
+  },
+  {
+   "en": "Factory test report, May 2011",
+   "el": "Αναφορά εργοστασιακού ελέγχου, Μάιος 2011",
+   "ru": "Заводской протокол проверки, май 2011",
+   "es": "Informe de prueba de fábrica, mayo de 2011"
+  }
+ ]
+}

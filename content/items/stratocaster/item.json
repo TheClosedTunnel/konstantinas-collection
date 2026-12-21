@@ -1,0 +1,65 @@
+{
+ "slug": "stratocaster",
+ "order": 11,
+ "category": "guitars",
+ "price": 550,
+ "status": "available",
+ "page": true,
+ "title": {
+  "en": "Fender Stratocaster in Sunburst",
+  "el": "Fender Stratocaster σε Sunburst",
+  "ru": "Fender Stratocaster в цвете Sunburst",
+  "es": "Fender Stratocaster en Sunburst"
+ },
+ "subtitle": {
+  "en": "Made in Mexico · Circa 1993–94 neck · EMG HSS pickups · SKB hard case",
+  "el": "Κατασκευή Μεξικού · Μπράτσο περ. 1993–94 · Μαγνήτες EMG HSS · Σκληρή θήκη SKB",
+  "ru": "Сделано в Мексике · Гриф около 1993–94 гг. · Датчики EMG HSS · Жёсткий кейс SKB",
+  "es": "Hecha en México · Mástil de hacia 1993–94 · Pastillas EMG HSS · Estuche rígido SKB"
+ },
+ "captions": [
+  {
+   "en": "The guitar in its SKB case",
+   "el": "Η κιθάρα στη θήκη SKB",
+   "ru": "Гитара в кейсе SKB",
+   "es": "La guitarra en su estuche SKB"
+  },
+  {
+   "en": "EMG pickups and controls",
+   "el": "Μαγνήτες EMG και χειριστήρια",
+   "ru": "Датчики EMG и регуляторы",
+   "es": "Pastillas EMG y controles"
+  },
+  {
+   "en": "Fender headstock, Made in Mexico",
+   "el": "Κεφαλή Fender, Made in Mexico",
+   "ru": "Головка грифа Fender, Made in Mexico",
+   "es": "Clavijero Fender, Made in Mexico"
+  },
+  {
+   "en": "Back of the guitar",
+   "el": "Η πίσω πλευρά",
+   "ru": "Вид сзади",
+   "es": "Vista trasera"
+  },
+  {
+   "en": "Back plates and neck heel",
+   "el": "Καπάκια και πτέρνα του μπράτσου",
+   "ru": "Крышки и пятка грифа",
+   "es": "Tapas traseras y talón del mástil"
+  },
+  {
+   "en": "Case compartment with the tremolo arm",
+   "el": "Θήκη αποθήκευσης με τον μοχλό tremolo",
+   "ru": "Отделение кейса с рычагом тремоло",
+   "es": "Compartimento del estuche con la palanca de trémolo"
+  },
+  {
+   "en": "SKB case, closed",
+   "el": "Η θήκη SKB κλειστή",
+   "ru": "Кейс SKB в закрытом виде",
+   "es": "Estuche SKB cerrado"
+  }
+ ],
+ "story_link": true
+}

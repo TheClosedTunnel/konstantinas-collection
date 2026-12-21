@@ -1,0 +1,89 @@
+{
+ "slug": "genelec",
+ "order": 1,
+ "category": "monitoring",
+ "price": 4950,
+ "status": "available",
+ "page": true,
+ "title": "Genelec 8240A × 5 + 7260A",
+ "subtitle": {
+  "en": "5.1 DSP monitoring system · GLM AutoCal kit · Stands, isolation platforms and bags",
+  "el": "Σύστημα παρακολούθησης 5.1 με DSP · Κιτ GLM AutoCal · Βάσεις, πλατφόρμες απομόνωσης και τσάντες",
+  "ru": "Система мониторинга 5.1 с DSP · Комплект GLM AutoCal · Стойки, платформы и сумки",
+  "es": "Sistema de monitorización 5.1 con DSP · Kit GLM AutoCal · Soportes, plataformas de aislamiento y bolsas"
+ },
+ "captions": [
+  {
+   "en": "Five 8240A monitors",
+   "el": "Πέντε μόνιτορ 8240A",
+   "ru": "Пять мониторов 8240A",
+   "es": "Cinco monitores 8240A"
+  },
+  {
+   "en": "One 8240A from the front",
+   "el": "Ένα 8240A από μπροστά",
+   "ru": "Один 8240A спереди",
+   "es": "Un 8240A de frente"
+  },
+  {
+   "en": "The five monitors from the back",
+   "el": "Τα πέντε μόνιτορ από πίσω",
+   "ru": "Все пять мониторов сзади",
+   "es": "Los cinco monitores por detrás"
+  },
+  {
+   "en": "8240A inputs and settings",
+   "el": "Είσοδοι και ρυθμίσεις του 8240A",
+   "ru": "Входы и настройки 8240A",
+   "es": "Entradas y ajustes del 8240A"
+  },
+  {
+   "en": "7260A subwoofer",
+   "el": "Subwoofer 7260A",
+   "ru": "Сабвуфер 7260A",
+   "es": "Subwoofer 7260A"
+  },
+  {
+   "en": "7260A inputs and outputs",
+   "el": "Είσοδοι και έξοδοι του 7260A",
+   "ru": "Входы и выходы 7260A",
+   "es": "Entradas y salidas del 7260A"
+  },
+  {
+   "en": "GLM interface and measurement microphone",
+   "el": "Διεπαφή GLM και μικρόφωνο μέτρησης",
+   "ru": "Интерфейс GLM и измерительный микрофон",
+   "es": "Interfaz GLM y micrófono de medición"
+  },
+  {
+   "en": "K&M stand",
+   "el": "Βάση K&M",
+   "ru": "Стойка K&M",
+   "es": "Soporte K&M"
+  },
+  {
+   "en": "Three Auralex GRAMMA platforms",
+   "el": "Τρεις πλατφόρμες Auralex GRAMMA",
+   "ru": "Три платформы Auralex GRAMMA",
+   "es": "Tres plataformas Auralex GRAMMA"
+  },
+  {
+   "en": "Genelec bags",
+   "el": "Τσάντες Genelec",
+   "ru": "Сумки Genelec",
+   "es": "Bolsas Genelec"
+  },
+  {
+   "en": "XLR cables",
+   "el": "Καλώδια XLR",
+   "ru": "Кабели XLR",
+   "es": "Cables XLR"
+  },
+  {
+   "en": "Looms and power cables",
+   "el": "Πολυκαλώδια και καλώδια ρεύματος",
+   "ru": "Жгуты и кабели питания",
+   "es": "Mangueras y cables de alimentación"
+  }
+ ]
+}

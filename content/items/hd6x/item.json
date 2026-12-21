@@ -1,0 +1,65 @@
+{
+ "slug": "hd6x",
+ "order": 7,
+ "category": "guitars",
+ "price": 2000,
+ "status": "available",
+ "page": true,
+ "title": "2006 Gibson Les Paul HD.6X-PRO Digital",
+ "subtitle": {
+  "en": "Metallic Blue · Made in USA · Original Gibson rolling case",
+  "el": "Metallic Blue · Κατασκευή ΗΠΑ · Αυθεντική θήκη Gibson με ρόδες",
+  "ru": "Metallic Blue · Сделано в США · Оригинальный кейс Gibson на колёсах",
+  "es": "Metallic Blue · Hecha en EE. UU. · Estuche original Gibson con ruedas"
+ },
+ "captions": [
+  {
+   "en": "In the blue-lined case",
+   "el": "Στη θήκη με μπλε επένδυση",
+   "ru": "В кейсе с синей обивкой",
+   "es": "En el estuche forrado de azul"
+  },
+  {
+   "en": "Bridge and hexaphonic pickup",
+   "el": "Γέφυρα και εξαφωνικός μαγνήτης",
+   "ru": "Бридж и гексафонический датчик",
+   "es": "Puente y pastilla hexafónica"
+  },
+  {
+   "en": "Fine lines around the controls",
+   "el": "Λεπτές γραμμές γύρω από τα χειριστήρια",
+   "ru": "Тонкие линии у ручек",
+   "es": "Líneas finas junto a los controles"
+  },
+  {
+   "en": "Back of the body",
+   "el": "Πίσω πλευρά του σώματος",
+   "ru": "Задняя дека",
+   "es": "Trasera del cuerpo"
+  },
+  {
+   "en": "Headstock",
+   "el": "Κεφαλή",
+   "ru": "Головка грифа",
+   "es": "Clavijero"
+  },
+  {
+   "en": "Tuners and Made in USA stamp",
+   "el": "Κλειδιά και σφραγίδα Made in USA",
+   "ru": "Колки и штамп Made in USA",
+   "es": "Clavijas y sello Made in USA"
+  },
+  {
+   "en": "Case keys and factory checklist",
+   "el": "Κλειδιά θήκης και εργοστασιακή λίστα ελέγχου",
+   "ru": "Ключи кейса и заводской чек-лист",
+   "es": "Llaves del estuche y lista de control de fábrica"
+  },
+  {
+   "en": "Rolling case with handle",
+   "el": "Θήκη με ρόδες και χερούλι",
+   "ru": "Кейс на колёсах с ручкой",
+   "es": "Estuche con ruedas y asa"
+  }
+ ]
+}
