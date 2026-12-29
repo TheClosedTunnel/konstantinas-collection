@@ -1,6 +1,7 @@
 {
   "_doc": "Site settings. site_url has no trailing slash. Change it when the custom domain is attached.",
-  "site_url": "https://theclosedtunnel.github.io/konstantinas-collection",
+  "site_url": "https://konstantinas-collection.com",
+  "custom_domain": "konstantinas-collection.com",
   "site_name": "KonstantinAS Collection",
   "languages": ["en", "el", "ru", "es"],
   "default_language": "en",

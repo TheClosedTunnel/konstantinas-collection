@@ -18,7 +18,7 @@
  */
 
 // ---------- settings ----------
-var SITE_URL = 'https://theclosedtunnel.github.io/konstantinas-collection'; // no trailing slash
+var SITE_URL = 'https://konstantinas-collection.com'; // no trailing slash
 var SENDER_NAME = 'KonstantinAS Collection';
 var SEND_CONFIRMATION = true;   // thank-you email to the buyer (once per email and item)
 var NOTIFY_ME = true;           // short email to you about each new request
