@@ -152,7 +152,7 @@ def interest_block(it, lang, title, pr, url):
     <label>{esc(t["form_email"])}<input name="email" type="email" required maxlength="150" autocomplete="email"></label>
     <label>{esc(t["form_offer"])}<input name="offer" type="number" min="1" step="1" inputmode="numeric"></label>
     <label>{esc(t["form_comment"])}<textarea name="comment" rows="3" maxlength="1000"></textarea></label>
-    <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+    <label class="hp" aria-hidden="true">Leave this empty<input name="hp_check" tabindex="-1" autocomplete="off"></label>
     <p class="small form-note">{esc(t["form_privacy"])}{"" if endpoint else " " + esc(t["form_wa_note"])}</p>
     <p class="form-error" role="alert" hidden></p>
     <div class="form-actions">
