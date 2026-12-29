@@ -4,7 +4,7 @@
 Usage: python3 build.py
 Edit content/ (texts, prices, status) and photos/ (public photo copies), then rebuild.
 """
-import json, shutil, html, re
+import json, shutil, html, re, hashlib
 from pathlib import Path
 from urllib.parse import quote
 from PIL import Image
@@ -22,6 +22,8 @@ LANG_SHORT = {"en": "EN", "el": "ΕΛ", "ru": "RU", "es": "ES"}
 OG_LOCALE = {"en": "en_GB", "el": "el_GR", "ru": "ru_RU", "es": "es_ES"}
 
 esc = html.escape
+# Cache-busting: asset URLs carry a short hash of the file, so browsers fetch the new file after each change.
+VER = {f: hashlib.sha1((ROOT / "assets" / f).read_bytes()).hexdigest()[:8] for f in ("style.css", "site.js")}
 
 
 def tr(v, lang):
@@ -241,7 +243,7 @@ def page(lang, path, title, desc, body, items, og_image=None, current_cat=None, 
 <meta property="og:locale" content="{OG_LOCALE[lang]}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="{rel}assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="{rel}assets/style.css">
+<link rel="stylesheet" href="{rel}assets/style.css?v={VER['style.css']}">
 </head>
 <body class="{SEASON_CLASS}">
 {nav(lang, rel, path, cats_nav(lang, rel, items, current_cat))}
@@ -249,7 +251,7 @@ def page(lang, path, title, desc, body, items, og_image=None, current_cat=None, 
 {body.replace("{rel}", rel)}
 </main>
 {footer(lang, rel)}
-<script src="{rel}assets/site.js" defer></script>
+<script src="{rel}assets/site.js?v={VER['site.js']}" defer></script>
 </body>
 </html>
 """
