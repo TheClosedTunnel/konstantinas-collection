@@ -3,7 +3,7 @@
  "order": 11,
  "category": "guitars",
  "price": 550,
- "status": "available",
+ "status": "on_hold",
  "page": true,
  "title": {
   "en": "Fender Stratocaster in Sunburst",

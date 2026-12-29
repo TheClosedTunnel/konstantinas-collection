@@ -121,6 +121,52 @@ def contact_buttons(lang, msg, cls=""):
     return "".join(parts)
 
 
+def interest_block(it, lang, title, pr, url):
+    """On-hold item: 'Register interest' button + a small form in a dialog.
+    The form posts to CFG["interest_endpoint"] (Google Apps Script -> private Google Sheet).
+    Without an endpoint it falls back to WhatsApp with the same text."""
+    t = T[lang]
+    msg = t["interest_msg"].format(title=title, price=pr)
+    endpoint = CFG.get("interest_endpoint", "").strip()
+    wa = CFG["contact"].get("whatsapp", "").strip()
+    i18n = {k: t[k] for k in ("form_sending", "form_error", "msg_offer", "msg_from")}
+    return f"""<div class="interest">
+  <h2 class="contact-title">{esc(t["interest_title"])}</h2>
+  <p>{esc(t["interest_p"])}</p>
+  <button type="button" class="btn btn-primary btn-interest" data-open="interest-dialog">{esc(t["btn_interest"])}</button>
+</div>
+<dialog class="interest-dialog" id="interest-dialog" aria-labelledby="interest-h">
+  <form class="interest-form" method="post" data-endpoint="{esc(endpoint)}" data-wa="{esc(wa)}" data-i18n='{esc(json.dumps(i18n, ensure_ascii=False))}' novalidate>
+    <button type="button" class="dlg-close" data-close aria-label="{esc(t["close"])}">×</button>
+    <h2 id="interest-h">{esc(t["btn_interest"])}</h2>
+    <p class="interest-msg">{esc(msg)}</p>
+    <input type="hidden" name="message" value="{esc(msg)}">
+    <input type="hidden" name="slug" value="{esc(it["slug"])}">
+    <input type="hidden" name="item" value="{esc(title)}">
+    <input type="hidden" name="price" value="{it.get("price") or ""}">
+    <input type="hidden" name="lang" value="{lang}">
+    <input type="hidden" name="url" value="{esc(url)}">
+    <label>{esc(t["form_name"])}<input name="name" required maxlength="100" autocomplete="name"></label>
+    <label>{esc(t["form_email"])}<input name="email" type="email" required maxlength="150" autocomplete="email"></label>
+    <label>{esc(t["form_offer"])}<input name="offer" type="number" min="1" step="1" inputmode="numeric"></label>
+    <label>{esc(t["form_comment"])}<textarea name="comment" rows="3" maxlength="1000"></textarea></label>
+    <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+    <p class="small form-note">{esc(t["form_privacy"])}{"" if endpoint else " " + esc(t["form_wa_note"])}</p>
+    <p class="form-error" role="alert" hidden></p>
+    <div class="form-actions">
+      <button type="submit" class="btn btn-primary">{esc(t["form_send"])}</button>
+      <button type="button" class="btn btn-ghost" data-close>{esc(t["form_cancel"])}</button>
+    </div>
+  </form>
+  <div class="interest-thanks" hidden>
+    <button type="button" class="dlg-close" data-close aria-label="{esc(t["close"])}">×</button>
+    <h2>{esc(t["form_thanks_title"])}</h2>
+    <p>{esc(t["form_thanks"])}</p>
+    <p><button type="button" class="btn btn-primary" data-close>{esc(t["close"])}</button></p>
+  </div>
+</dialog>"""
+
+
 def footer(lang, rel):
     t = T[lang]
     lines = "".join(f"<p>{esc(x)}</p>" for x in t["footer_lines"])
@@ -349,7 +395,12 @@ def item_page(items, it, lang):
     msg = t["msg_item"].format(title=title, price=pr, url=url)
     badge = f'<span class="badge badge-{status}">{t["status_" + status]}</span>'
     btn_label = t["btn_ask_accessory"] if it["category"] == "accessories" else t["btn_viewing"]
-    contact = "" if status == "sold" else f'<h2 class="contact-title">{esc(btn_label)}</h2>{contact_buttons(lang, msg)}'
+    if status == "sold":
+        contact = ""
+    elif status == "on_hold":
+        contact = interest_block(it, lang, title, pr, url)
+    else:
+        contact = f'<h2 class="contact-title">{esc(btn_label)}</h2>{contact_buttons(lang, msg)}'
     body = f"""
 <article class="item status-{status}">
   <div class="wrap">

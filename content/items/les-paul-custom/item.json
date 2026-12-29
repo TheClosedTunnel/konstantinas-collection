@@ -3,7 +3,7 @@
  "order": 5,
  "category": "guitars",
  "price": 3200,
- "status": "available",
+ "status": "on_hold",
  "page": true,
  "title": "Gibson Les Paul Custom in Ebony",
  "subtitle": {
