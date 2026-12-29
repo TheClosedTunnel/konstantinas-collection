@@ -40,7 +40,9 @@ def load_items():
         it["body"] = {l: (d / f"{l}.md").read_text() if (d / f"{l}.md").exists() else None for l in LANGS}
         it["photos"] = sorted((ROOT / "photos" / it["slug"]).glob("*.jpg"))
         items.append(it)
-    return sorted(items, key=lambda i: i["order"])
+    # Within each category: items for sale first, then on hold, then sold; "order" breaks ties.
+    rank = {"available": 0, "reserved": 0, "on_hold": 1, "sold": 2}
+    return sorted(items, key=lambda i: (rank.get(i.get("status", "available"), 0), i["order"]))
 
 
 def price(it, lang):
@@ -150,7 +152,7 @@ def interest_block(it, lang, title, pr, url):
     <label>{esc(t["form_email"])}<input name="email" type="email" required maxlength="150" autocomplete="email"></label>
     <label>{esc(t["form_offer"])}<input name="offer" type="number" min="1" step="1" inputmode="numeric"></label>
     <label>{esc(t["form_comment"])}<textarea name="comment" rows="3" maxlength="1000"></textarea></label>
-    <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+    <label class="hp" aria-hidden="true">Leave this empty<input name="hp_check" tabindex="-1" autocomplete="off"></label>
     <p class="small form-note">{esc(t["form_privacy"])}{"" if endpoint else " " + esc(t["form_wa_note"])}</p>
     <p class="form-error" role="alert" hidden></p>
     <div class="form-actions">

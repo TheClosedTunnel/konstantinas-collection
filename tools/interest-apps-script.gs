@@ -72,36 +72,58 @@ function doGet() {
 }
 
 function doPost(e) {
-  var p = (e && e.parameter) || {};
-  if (p.website) return ok_();                       // honeypot: bots only
+  try {
+    return json_(record_((e && e.parameter) || {}));
+  } catch (err) {
+    console.error(err);
+    return json_({ ok: false, error: String(err && err.message || err) });
+  }
+}
+
+function record_(p) {
   var slug = String(p.slug || '');
-  if (!ITEMS.hasOwnProperty(slug)) return ok_();
+  if (!ITEMS.hasOwnProperty(slug)) return { ok: false, error: 'unknown item' };
   var email = clean_(p.email, 150).toLowerCase();
   var name = clean_(p.name, 100);
-  if (!name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return ok_();
+  if (!name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return { ok: false, error: 'name or email' };
   var lang = LANGS.indexOf(p.lang) >= 0 ? p.lang : 'en';
   var url = pageUrl_(lang, slug);
   var price = toInt_(p.price), offer = toInt_(p.offer);
+  var spam = !!clean_(p.hp_check, 200);                 // hidden field: bots fill it; kept, but flagged and no emails
+  var comment = clean_(p.comment, 1000);
 
   var lock = LockService.getScriptLock(); lock.waitLock(20000);
+  var repeat;
   try {
     var sh = requests_();
-    var repeat = sh.getDataRange().getValues().slice(1).some(function (r) {
+    repeat = sh.getDataRange().getValues().slice(1).some(function (r) {
       return r[C['Slug']] === slug && String(r[C['Email']]).toLowerCase() === email;
     });
     sh.appendRow([new Date(), ITEMS[slug], slug, price, offer, safe_(name), safe_(email),
-                  safe_(clean_(p.message, 300)), safe_(clean_(p.comment, 1000)), lang, url, '']);
+                  safe_(clean_(p.message, 300)), safe_((spam ? '[possible spam] ' : '') + comment), lang, url, '']);
     refreshSummary();
-    if (SEND_CONFIRMATION && !repeat) send_(email, name, lang, slug, url, 'confirm');
-    if (NOTIFY_ME) {
-      MailApp.sendEmail(Session.getEffectiveUser().getEmail(),
-        'New interest: ' + ITEMS[slug] + (repeat ? ' (repeat)' : ''),
-        [ITEMS[slug] + ' · €' + price, 'Offer: ' + (offer ? '€' + offer : '—'), name + ' <' + email + '>',
-         'Comment: ' + (clean_(p.comment, 1000) || '—'), url].join('\n'),
-        { name: SENDER_NAME });
-    }
   } finally { lock.releaseLock(); }
-  return ok_();
+
+  var mailed = true;
+  if (!spam) {
+    try {
+      if (SEND_CONFIRMATION && !repeat) send_(email, name, lang, slug, url, 'confirm');
+      if (NOTIFY_ME) {
+        MailApp.sendEmail(Session.getEffectiveUser().getEmail(),
+          'New interest: ' + ITEMS[slug] + (repeat ? ' (repeat)' : ''),
+          [ITEMS[slug] + ' · €' + price, 'Offer: ' + (offer ? '€' + offer : '—'), name + ' <' + email + '>',
+           'Comment: ' + (comment || '—'), url].join('\n'),
+          { name: SENDER_NAME });
+      }
+    } catch (err) { console.error(err); mailed = false; }  // the request is saved even if email fails
+  }
+  return { ok: true, mailed: mailed };
+}
+
+/** Run this once from the editor (select testSetup → Run): it asks for all permissions and sends you a test email. */
+function testSetup() {
+  requests_(); refreshSummary();
+  MailApp.sendEmail(Session.getEffectiveUser().getEmail(), 'KonstantinAS Collection: test', 'Sheet and email work. Emails left today: ' + MailApp.getRemainingDailyQuota());
 }
 
 // ---------- menu ----------
@@ -143,7 +165,7 @@ function pending_(slug) {
   var rows = requests_().getDataRange().getValues(), by = {}, list = [];
   for (var i = 1; i < rows.length; i++) {
     var r = rows[i];
-    if (r[C['Slug']] !== slug) continue;
+    if (r[C['Slug']] !== slug || spam_(r)) continue;
     var em = String(r[C['Email']]).replace(/^'/, '').toLowerCase();
     var g = by[em];
     if (!g) { g = by[em] = { email: em, name: String(r[C['Name']]).replace(/^'/, ''), lang: r[C['Language']] || 'en', rows: [], done: false }; list.push(g); }
@@ -159,7 +181,7 @@ function refreshSummary() {
   var sum = ss.getSheetByName('Summary') || ss.insertSheet('Summary');
   var out = [['Item', 'Code', 'Listed price € (latest)', 'Unique requests', 'All requests', 'With own price', 'Last request']];
   Object.keys(ITEMS).forEach(function (slug) {
-    var mine = rows.filter(function (r) { return r[C['Slug']] === slug; });
+    var mine = rows.filter(function (r) { return r[C['Slug']] === slug && !spam_(r); });
     var uniq = {}, offers = 0, last = '', price = '';
     mine.forEach(function (r) {
       uniq[String(r[C['Email']]).toLowerCase()] = 1;
@@ -199,4 +221,5 @@ function pageUrl_(lang, slug) { return SITE_URL + '/' + (lang === 'en' ? '' : la
 function clean_(v, max) { return String(v || '').replace(/[\u0000-\u001f]+/g, ' ').trim().slice(0, max); }
 function safe_(v) { return /^[=+\-@]/.test(v) ? "'" + v : v; }   // no formulas from the web
 function toInt_(v) { var n = parseInt(String(v || '').replace(/[^\d]/g, ''), 10); return n > 0 && n < 1e7 ? n : ''; }
-function ok_() { return ContentService.createTextOutput(JSON.stringify({ ok: true })).setMimeType(ContentService.MimeType.JSON); }
+function spam_(r) { return /^'?\[possible spam\]/.test(String(r[C['Comment']])); }
+function json_(o) { return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON); }

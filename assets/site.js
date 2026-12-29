@@ -38,7 +38,6 @@
     form.addEventListener('submit',function(e){
       e.preventDefault(); err.hidden=true;
       if(!form.checkValidity()){ form.reportValidity(); return; }
-      if(form.website.value) { done(); return; } // bots fill the hidden field
       var f=new FormData(form), ep=form.dataset.endpoint;
       if(!ep){ // no backend yet: send the same request through WhatsApp
         var txt=f.get('message')+(f.get('offer')?' '+L.msg_offer.replace('{offer}',f.get('offer')):'')
@@ -48,9 +47,12 @@
         done(); return;
       }
       sendBtn.disabled=true; sendBtn.textContent=L.form_sending;
-      // Google Apps Script web app: a simple form POST; the response is opaque (no-cors).
-      fetch(ep,{method:'POST',mode:'no-cors',body:new URLSearchParams(f)})
-        .then(function(){ sendBtn.disabled=false; sendBtn.textContent=sendLabel; done(); })
+      // Google Apps Script web app: a simple form POST (no preflight). Show thanks only when the
+      // script answers {"ok":true}, i.e. the request is recorded in the Sheet.
+      fetch(ep,{method:'POST',body:new URLSearchParams(f)})
+        .then(function(r){ return r.json(); })
+        .then(function(j){ if(!j || !j.ok) throw new Error((j && j.error) || 'not ok');
+          sendBtn.disabled=false; sendBtn.textContent=sendLabel; done(); })
         .catch(fail);
     });
   });
