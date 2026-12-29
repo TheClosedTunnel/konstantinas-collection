@@ -11,7 +11,7 @@
     "whatsapp": "35799201228",
     "telegram": "Sunboat"
   },
-  "interest_endpoint": "",
+  "interest_endpoint": "https://script.google.com/macros/s/AKfycbyeOpAhzeXmQdov6EoZWqHGU_Nkhoi4JfrfJQcwixLCfTZDcbeMu3iexW_8KFgTcD3_ig/exec",
   "_interest_doc": "URL of the Google Apps Script web app (tools/interest-apps-script.gs) that stores 'Register interest' requests in a private Google Sheet. While empty, the form sends the request through WhatsApp instead.",
   "music": {
     "apple_embed": "https://embed.music.apple.com/us/album/plastecene-terrain-ep/527094628",
