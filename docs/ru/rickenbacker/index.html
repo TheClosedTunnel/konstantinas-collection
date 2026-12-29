@@ -66,7 +66,7 @@
   <button type="button" class="btn btn-primary btn-interest" data-open="interest-dialog">Сообщите о вашем интересе</button>
 </div>
 <dialog class="interest-dialog" id="interest-dialog" aria-labelledby="interest-h">
-  <form class="interest-form" method="post" data-endpoint="" data-wa="35799201228" data-i18n='{&quot;form_sending&quot;: &quot;Отправляем…&quot;, &quot;form_error&quot;: &quot;Не удалось отправить. Попробуйте ещё раз или напишите нам в WhatsApp.&quot;, &quot;msg_offer&quot;: &quot;Моя цена: {offer} €.&quot;, &quot;msg_from&quot;: &quot;Имя: {name}, почта: {email}.&quot;}' novalidate>
+  <form class="interest-form" method="post" data-endpoint="https://script.google.com/macros/s/AKfycbyeOpAhzeXmQdov6EoZWqHGU_Nkhoi4JfrfJQcwixLCfTZDcbeMu3iexW_8KFgTcD3_ig/exec" data-wa="35799201228" data-i18n='{&quot;form_sending&quot;: &quot;Отправляем…&quot;, &quot;form_error&quot;: &quot;Не удалось отправить. Попробуйте ещё раз или напишите нам в WhatsApp.&quot;, &quot;msg_offer&quot;: &quot;Моя цена: {offer} €.&quot;, &quot;msg_from&quot;: &quot;Имя: {name}, почта: {email}.&quot;}' novalidate>
     <button type="button" class="dlg-close" data-close aria-label="Закрыть">×</button>
     <h2 id="interest-h">Сообщите о вашем интересе</h2>
     <p class="interest-msg">Меня интересует 2010 Rickenbacker 360/12 за 2 600 €. Сообщите, пожалуйста, когда начнётся продажа.</p>
@@ -81,7 +81,7 @@
     <label>Ваша цена в €, если другая (необязательно)<input name="offer" type="number" min="1" step="1" inputmode="numeric"></label>
     <label>Комментарий или вопрос (необязательно)<textarea name="comment" rows="3" maxlength="1000"></textarea></label>
     <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
-    <p class="small form-note">Имя и почту мы используем только для того, чтобы связаться с вами по этому инструменту. Форма откроет WhatsApp с вашим сообщением.</p>
+    <p class="small form-note">Имя и почту мы используем только для того, чтобы связаться с вами по этому инструменту.</p>
     <p class="form-error" role="alert" hidden></p>
     <div class="form-actions">
       <button type="submit" class="btn btn-primary">Отправить</button>
