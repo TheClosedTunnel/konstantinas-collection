@@ -40,7 +40,9 @@ def load_items():
         it["body"] = {l: (d / f"{l}.md").read_text() if (d / f"{l}.md").exists() else None for l in LANGS}
         it["photos"] = sorted((ROOT / "photos" / it["slug"]).glob("*.jpg"))
         items.append(it)
-    return sorted(items, key=lambda i: i["order"])
+    # Within each category: items for sale first, then on hold, then sold; "order" breaks ties.
+    rank = {"available": 0, "reserved": 0, "on_hold": 1, "sold": 2}
+    return sorted(items, key=lambda i: (rank.get(i.get("status", "available"), 0), i["order"]))
 
 
 def price(it, lang):
