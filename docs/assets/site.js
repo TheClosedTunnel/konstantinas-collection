@@ -18,6 +18,43 @@
     });
   });
 
+  // Register interest (on-hold items): dialog with a short form.
+  document.querySelectorAll('[data-open]').forEach(function(b){
+    var d=document.getElementById(b.dataset.open); if(!d) return;
+    var form=d.querySelector('form'), thanks=d.querySelector('.interest-thanks'), err=d.querySelector('.form-error');
+    var L=JSON.parse(form.dataset.i18n||'{}'), sendBtn=form.querySelector('[type=submit]'), sendLabel=sendBtn.textContent;
+    function close(){ if(d.open) d.close(); }
+    d.addEventListener('close',function(){document.body.classList.remove('dlg-open');});
+    b.addEventListener('click',function(){
+      form.hidden=false; thanks.hidden=true; err.hidden=true;
+      if(d.showModal) d.showModal(); else d.setAttribute('open','');
+      document.body.classList.add('dlg-open');
+      var n=form.querySelector('[name=name]'); if(n) n.focus();
+    });
+    d.querySelectorAll('[data-close]').forEach(function(c){c.addEventListener('click',close);});
+    d.addEventListener('click',function(e){if(e.target===d) close();});
+    function done(){ form.hidden=true; thanks.hidden=false; form.reset(); }
+    function fail(){ err.textContent=L.form_error; err.hidden=false; sendBtn.disabled=false; sendBtn.textContent=sendLabel; }
+    form.addEventListener('submit',function(e){
+      e.preventDefault(); err.hidden=true;
+      if(!form.checkValidity()){ form.reportValidity(); return; }
+      if(form.website.value) { done(); return; } // bots fill the hidden field
+      var f=new FormData(form), ep=form.dataset.endpoint;
+      if(!ep){ // no backend yet: send the same request through WhatsApp
+        var txt=f.get('message')+(f.get('offer')?' '+L.msg_offer.replace('{offer}',f.get('offer')):'')
+          +(f.get('comment')?' '+f.get('comment'):'')+' '+f.get('url')+' '
+          +L.msg_from.replace('{name}',f.get('name')).replace('{email}',f.get('email'));
+        window.open('https://wa.me/'+form.dataset.wa+'?text='+encodeURIComponent(txt),'_blank','noopener');
+        done(); return;
+      }
+      sendBtn.disabled=true; sendBtn.textContent=L.form_sending;
+      // Google Apps Script web app: a simple form POST; the response is opaque (no-cors).
+      fetch(ep,{method:'POST',mode:'no-cors',body:new URLSearchParams(f)})
+        .then(function(){ sendBtn.disabled=false; sendBtn.textContent=sendLabel; done(); })
+        .catch(fail);
+    });
+  });
+
   // Gallery lightbox
   var g=document.querySelector('.gallery'); if(!g) return;
   var links=[].slice.call(g.querySelectorAll('a[data-index]')); if(!links.length) return;
