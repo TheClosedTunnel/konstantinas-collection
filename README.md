@@ -38,4 +38,7 @@ The Sheet records the price shown on the page at the moment of each request. To 
 
 ## Custom domain
 
-When a domain is attached, set `site_url` (and add `"custom_domain": "example.com"`) in `content/config.json` and rebuild.
+The site runs at https://konstantinas-collection.com (`site_url` and `custom_domain` in `content/config.json`;
+the build writes `docs/CNAME`). Old `theclosedtunnel.github.io/konstantinas-collection/...` links are redirected by GitHub Pages.
+DNS (Namecheap): A `@` → 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153;
+AAAA `@` → 2606:50c0:8000::153, 2606:50c0:8001::153, 2606:50c0:8002::153, 2606:50c0:8003::153; CNAME `www` → theclosedtunnel.github.io.
