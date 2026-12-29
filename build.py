@@ -164,6 +164,7 @@ def interest_block(it, lang, title, pr, url):
     <button type="button" class="dlg-close" data-close aria-label="{esc(t["close"])}">×</button>
     <h2>{esc(t["form_thanks_title"])}</h2>
     <p>{esc(t["form_thanks"])}</p>
+    {f'<p class="small">{esc(t["form_thanks_email"])}</p>' if endpoint else ""}
     <p><button type="button" class="btn btn-primary" data-close>{esc(t["close"])}</button></p>
   </div>
 </dialog>"""
@@ -261,6 +262,9 @@ def card(it, lang):
     cover = f'{{rel}}img/{it["slug"]}/01-s.jpg' if it["photos"] else ""
     status = it.get("status", "available")
     badge = f'<span class="badge badge-{status}">{t["status_" + status]}</span>' if status != "available" else ""
+    if status == "on_hold":
+        badge += f'<span class="card-cta">{esc(t["card_interest"])} →</span>'
+    more = t["card_interest"] + " →" if status == "on_hold" else (t["view_listing"] + " →" if it["page"] else t["listing_soon"])
     inner = f"""
   <div class="card-img"><img src="{cover}" alt="{esc(title)}" loading="lazy">{badge}</div>
   <div class="card-text">
@@ -268,7 +272,7 @@ def card(it, lang):
     <h3>{esc(title)}</h3>
     <p class="card-sub">{esc(tr(it["subtitle"], lang))}</p>
     <p class="card-price">{esc(price(it, lang))}</p>
-    <p class="card-more">{t["view_listing"] + " →" if it["page"] else t["listing_soon"]}</p>
+    <p class="card-more">{esc(more)}</p>
   </div>"""
     cls = f"card status-{status}" + ("" if it["page"] else " is-soon")
     if it["page"]:
