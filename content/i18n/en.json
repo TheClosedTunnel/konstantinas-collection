@@ -59,6 +59,7 @@
  "notfound_p": "This page doesn’t exist. It may have been an item that has been removed.",
  "season_greeting": "Merry Christmas and a Happy New Year from Limassol",
  "btn_interest": "Register interest",
+ "card_interest": "Register interest",
  "interest_title": "This instrument is on hold",
  "interest_p": "It is not on sale yet. Register your interest and you’ll be among the first to know when it becomes available.",
  "interest_msg": "I’m interested in the {title} at {price}. Please let me know when it goes on sale.",

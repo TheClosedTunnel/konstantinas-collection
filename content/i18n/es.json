@@ -59,6 +59,7 @@
  "notfound_p": "Esta página no existe. Puede que el artículo ya se haya retirado.",
  "season_greeting": "Feliz Navidad y próspero Año Nuevo desde Limasol",
  "btn_interest": "Registrar interés",
+ "card_interest": "Registrar interés",
  "interest_title": "Este instrumento está en espera",
  "interest_p": "Todavía no está a la venta. Registre su interés y será de los primeros en saber cuándo esté disponible.",
  "interest_msg": "Me interesa {title} por {price}. Por favor, avísenme cuando salga a la venta.",

@@ -181,3 +181,7 @@ body.lb-open{overflow:hidden}
 .form-actions{display:flex;gap:10px;flex-wrap:wrap}
 .dlg-close{position:absolute;top:10px;right:12px;border:0;background:transparent;font-size:1.7rem;line-height:1;cursor:pointer;color:var(--muted)}
 body.dlg-open{overflow:hidden}
+.card-cta{position:absolute;left:10px;bottom:10px;font:600 .82rem/1 var(--sans);padding:.6em .9em;border-radius:999px;background:var(--accent);color:#fff;box-shadow:0 2px 8px rgba(0,0,0,.25);transition:background .2s}
+.card:hover .card-cta{background:var(--ink)}
+.card-cta{white-space:nowrap;max-width:calc(100% - 20px);overflow:hidden;text-overflow:ellipsis;box-sizing:border-box}
+@media (max-width:600px){.card-cta{font-size:.72rem;padding:.5em .7em;left:6px;bottom:6px}}
