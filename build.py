@@ -164,6 +164,7 @@ def interest_block(it, lang, title, pr, url):
     <button type="button" class="dlg-close" data-close aria-label="{esc(t["close"])}">×</button>
     <h2>{esc(t["form_thanks_title"])}</h2>
     <p>{esc(t["form_thanks"])}</p>
+    {f'<p class="small">{esc(t["form_thanks_email"])}</p>' if endpoint else ""}
     <p><button type="button" class="btn btn-primary" data-close>{esc(t["close"])}</button></p>
   </div>
 </dialog>"""

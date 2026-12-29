@@ -72,6 +72,7 @@
  "form_privacy": "Usamos su nombre y correo solo para contactarle sobre este instrumento.",
  "form_thanks_title": "Gracias por su interés.",
  "form_thanks": "Será de los primeros en saber cuándo este instrumento esté a la venta.",
+ "form_thanks_email": "Le hemos enviado una confirmación por correo. Si no la encuentra, revise la carpeta de spam.",
  "form_error": "Algo ha fallado. Inténtelo de nuevo o escríbanos por WhatsApp.",
  "form_wa_note": "El formulario abrirá WhatsApp con su mensaje.",
  "msg_offer": "Mi precio: {offer} €.",
