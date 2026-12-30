@@ -6,4 +6,4 @@ The sound set covers acoustic and electric pianos, orchestral instruments and KB
 
 The keyboard is packed in its original Kurzweil carton with fitted foam and protective wrapping. The box is marked 220–240 V. The visible surfaces appear well kept.
 
-! The keys, display, controls and outputs have yet to be checked for this sale. Please arrange unpacking in advance and bring headphones for a playing test.
+! You can test it on the spot before paying. Bring headphones to play it.
